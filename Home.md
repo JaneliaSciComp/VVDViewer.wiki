@@ -1,6 +1,6 @@
 # Welcome to the VVDViewer wiki!
 
-Table of contents will go here
+Table of contents
 
 * tutorials/getting started
 
