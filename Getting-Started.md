@@ -4,6 +4,21 @@
 
 ## File Loading and Management
 ### How to open a file
+Load data into VVD by dragging and dropping files onto the Workspace area.
 
 ![FileLoading](https://user-images.githubusercontent.com/105134786/167672245-17305eaf-046d-4490-a0b6-2e83778c0675.jpg)
 
+### Adjusting Gamma and Brightness
+These 2D parameters are applied on top of 3D rendered image)
+
+![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
+<img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top"> test test
+
+The parameters are set independently for each color (RGB).
+• Left bar (Gam); Gamma adjustment: 
+  - increases visibility of dimmer signals
+• Middle bar (Lum); Luminosity (i.e. brightness) adjustment: 
+  - increases/saturates brightness of all signals
+• Right bar (Eql); Equalization adjustment for High-dynamic range (HDR): 
+  - specifically brings dimmer signals to brighter (but this is less useful than Gam/Lum in most cases).
+  - this parameter also equalizes 4D brightness (i.e. across timepoints)
