@@ -2,7 +2,7 @@
 
 Table of contents
 
-* tutorials/getting started<br><br>
+* tutorials/getting started
 
 * explanations
 
