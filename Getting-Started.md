@@ -1,3 +1,6 @@
+# Getting started with VVD
+## Components of the VVD GUI
+![VVDviewerGUI](https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual%20%5BAutosaved%5D.jpg)
 
 ## File Loading and Management
 ### How to open a file
