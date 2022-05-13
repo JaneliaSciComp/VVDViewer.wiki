@@ -4,7 +4,7 @@
 
 ## File Loading and Management
 ### How to open a file
-Load data into VVD by dragging and dropping files onto the Workspace area.
+Load data into VVD by dragging and dropping files onto the Workspace area or selecting from drive.
 
 ![FileLoading](https://user-images.githubusercontent.com/105134786/167672245-17305eaf-046d-4490-a0b6-2e83778c0675.jpg)
 
