@@ -7,7 +7,7 @@
 VVD supports the following file formats for volume data:Supported volume formats; .lsm, .oib/oif, .nrrd, .zip, .tif, n5, .h5j. Mesh; .obj, .swc, .ply
 To load data into VVD, drag and drop files into the Workspace panel. 
 
-![FileLoading](https://user-images.githubusercontent.com/105134786/167672245-17305eaf-046d-4490-a0b6-2e83778c0675.jpg)
+![Workspace panel](https://user-images.githubusercontent.com/105134786/168444903-32aaa240-d68d-4bc9-ac1f-76c3d0a3c27a.jpg)
 
 ### Adjusting Gamma and Brightness
 These 2D parameters are applied on top of 3D rendered image)
@@ -23,3 +23,8 @@ The parameters are set independently for each color (RGB).
 • Right bar (Eql); Equalization adjustment for High-dynamic range (HDR): 
   - specifically brings dimmer signals to brighter (but this is less useful than Gam/Lum in most cases).
   - this parameter also equalizes 4D brightness (i.e. across timepoints)
+
+
+
+
+
