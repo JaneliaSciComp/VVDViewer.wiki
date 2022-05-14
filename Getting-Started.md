@@ -9,7 +9,7 @@ To load data into VVD, drag and drop files into the Workspace panel.
 
 ![Workspace panel](https://user-images.githubusercontent.com/105134786/168444903-32aaa240-d68d-4bc9-ac1f-76c3d0a3c27a.jpg)
 
-### Adjusting Gamma and Brightness
+### Output Adjustments: Gamma and Brightness
 These 2D parameters are applied on top of 3D rendered image)
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
