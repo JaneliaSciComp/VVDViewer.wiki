@@ -13,6 +13,10 @@ To load data into VVD, drag and drop files into the Workspace panel in the upper
 
 ![Workspace panel](https://user-images.githubusercontent.com/105134786/168444903-32aaa240-d68d-4bc9-ac1f-76c3d0a3c27a.jpg)
 
+You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the Workspace panel. When lightbulb is black, channel/group is hidden.
+![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
+
+
 ### Adjusting Image Gamma and Brightness
 
 These 2D adjustments are made in the Output Adjustment panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB).
