@@ -7,31 +7,29 @@ VVD Viewer is an interactive rendering tool for visualizing confocal microscopy 
 
 ## File Loading and Management
 ### How to open a file
-VVD supports the following file formats for volume data:Supported volume formats; .lsm, .oib/oif, .nrrd, .zip, .tif, n5, .h5j. Mesh; .obj, .swc, .ply
+VVD accepts volume data in the following file formats: .lsm, .oib/oif, .nrrd, .zip, .tif, n5, .h5j. Mesh; .obj, .swc, .ply
 
-To load data into VVD, drag and drop files into the Workspace panel. 
+To load data into VVD, drag and drop files into the Workspace panel in the upper left corner of the windwo. 
 
 ![Workspace panel](https://user-images.githubusercontent.com/105134786/168444903-32aaa240-d68d-4bc9-ac1f-76c3d0a3c27a.jpg)
 
-### Output Adjustments: Gamma and Brightness
+### Adjusting Image Gamma and Brightness
+
+These 2D adjustments are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB).
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
-These 2D parameters are applied on top of 3D rendered image. The parameters are set independently for each color (RGB).
+**Gamma(Gam):** Left slider. This can be used to increase the visibility of dimmer signals
 
-<img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
+**Luminosity (Lum):** Middle slider. This adjusts the brightness of all signals
 
-• Left bar (Gam); Gamma adjustment: 
-  - increases visibility of dimmer signals
-• Middle bar (Lum); Luminosity (i.e. brightness) adjustment: 
-  - increases/saturates brightness of all signals
-• Right bar (Eql); Equalization adjustment for High-dynamic range (HDR): 
-  - specifically brings dimmer signals to brighter (but this is less useful than Gam/Lum in most cases).
-  - this parameter also equalizes 4D brightness (i.e. across timepoints)
+**Equalization (Eql):** This makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It can also be used to equalizes brightness across time points in 4D data sets.
 
 Tip:
-The 2D parameter values are shared within a group. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
+The 2D parameter values are shared within a group of imates. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
 
+**Easy Mode**
 
+<img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
 
 
