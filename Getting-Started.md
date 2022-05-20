@@ -15,7 +15,7 @@ To load data into VVD, drag and drop files into the Workspace panel in the upper
 
 ### Adjusting Image Gamma and Brightness
 
-These 2D adjustments are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB).
+These 2D adjustments are made in the Output Adjustment panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB).
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
