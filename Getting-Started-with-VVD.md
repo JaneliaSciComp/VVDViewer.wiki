@@ -8,14 +8,15 @@ VVD Viewer is an interactive rendering tool for visualizing confocal microscopy 
 ## Opening Files
 VVD accepts volume data in the following file formats: .lsm, .oib/oif, .nrrd, .zip, .tif, n5, .h5j. Mesh; .obj, .swc, .ply
 
-To load data into VVD, drag and drop files into the Workspace panel in the upper left corner of the windwo. 
+To load data into VVD, drag and drop files into the **Workspace** panel in the upper left corner of the windwo. 
 
 ![](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/baa2331d3339d46f4dcaf5b89d9be9b28fbdb595/Workspace%20panel.jpg)
 
+Alternatively, select **Open Volume** from the **File** menu.
 
 ## Changing How Data Are Displayed
 
-### Selecting which data are displayed in **Render View** window
+### Selecting which data are displayed in the **Render View** window
 You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the **Workspace** panel. When lightbulb is black, channel/group is hidden. In the example below, only the red and blue channels of Group 1 are displayed in the **Render View**.
 
 
