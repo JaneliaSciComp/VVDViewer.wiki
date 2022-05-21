@@ -11,7 +11,8 @@ VVD accepts volume data in the following file formats: .lsm, .oib/oif, .nrrd, .z
 
 To load data into VVD, drag and drop files into the Workspace panel in the upper left corner of the windwo. 
 
-![Workspace panel](https://user-images.githubusercontent.com/105134786/168444903-32aaa240-d68d-4bc9-ac1f-76c3d0a3c27a.jpg)
+![](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/baa2331d3339d46f4dcaf5b89d9be9b28fbdb595/Workspace%20panel.jpg)
+
 
 ### Changing How Data Are Displayed
 You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the Workspace panel. When lightbulb is black, channel/group is hidden.
