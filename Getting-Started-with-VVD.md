@@ -24,9 +24,13 @@ You can hide or reveal different channels or groups by double-clicking on the li
 
 ### Adjusting Image Gamma and Brightness
 
-These 2D adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters can be set independently for each color (RGB), Selecting **Easy Mode** allows you to adjust all three channels at once.
+These 2D adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB).
+
+The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
+
+Three parameters can be adjusted:
 
 **Gamma(Gam):** Left slider. This can be used to increase the visibility of dimmer signals
 
@@ -34,10 +38,7 @@ These 2D adjustments are made in the **Output Adjustment** panel and are applied
 
 **Equalization (Eql):** This makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It can also be used to equalizes brightness across time points in 4D data sets.
 
-### Tip:
-The 2D parameter values are shared within a group of imates. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
-
-**Easy Mode**
+Alternatively, select **Easy Mode** to adjust all parameters at once.
 
 <img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
 
