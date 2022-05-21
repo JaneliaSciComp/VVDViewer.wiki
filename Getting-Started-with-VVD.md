@@ -1,12 +1,11 @@
-# Getting started with VVD
 
 VVD Viewer is an interactive rendering tool for visualizing confocal microscopy data. It combines the rendering of multi-channel volume data and polygon mesh data, allowing the properties of each dataset to be adjusted independently and quickly. The tool is designed for neurobiologists, to better visualize confocal samples stained with fluorescent markers.
 
-## Panels of the VVD User Interface
+# Panels of the VVD User Interface
 ![VVDviewerGUI](https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual%20%5BAutosaved%5D.jpg)
 
-## File Loading and Management
-### Opening Files
+# File Loading and Management
+## Opening Files
 VVD accepts volume data in the following file formats: .lsm, .oib/oif, .nrrd, .zip, .tif, n5, .h5j. Mesh; .obj, .swc, .ply
 
 To load data into VVD, drag and drop files into the Workspace panel in the upper left corner of the windwo. 
@@ -14,8 +13,10 @@ To load data into VVD, drag and drop files into the Workspace panel in the upper
 ![](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/baa2331d3339d46f4dcaf5b89d9be9b28fbdb595/Workspace%20panel.jpg)
 
 
-### Changing How Data Are Displayed
-You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the Workspace panel. When lightbulb is black, channel/group is hidden.
+## Changing How Data Are Displayed
+
+### Selecting which data are displayed in **Render View** window
+You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the **Workspace** panel. When lightbulb is black, channel/group is hidden. In the example below, only the red and blue channels of Group 1 are displayed in the **Render View**.
 
 
 ![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
@@ -23,7 +24,7 @@ You can hide or reveal different channels or groups by double-clicking on the li
 
 ### Adjusting Image Gamma and Brightness
 
-These 2D adjustments are made in the Output Adjustment panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB).
+These 2D adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters can be set independently for each color (RGB), Selecting **Easy Mode** allows you to adjust all three channels at once.
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
@@ -33,7 +34,7 @@ These 2D adjustments are made in the Output Adjustment panel and are applied on 
 
 **Equalization (Eql):** This makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It can also be used to equalizes brightness across time points in 4D data sets.
 
-Tip:
+### Tip:
 The 2D parameter values are shared within a group of imates. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
 
 **Easy Mode**
