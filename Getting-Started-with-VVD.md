@@ -1,8 +1,24 @@
 
 VVD Viewer is an interactive rendering tool for visualizing confocal microscopy data. It combines the rendering of multi-channel volume data and polygon mesh data, allowing the properties of each dataset to be adjusted independently and quickly. The tool is designed for neurobiologists, to better visualize confocal samples stained with fluorescent markers.
 
-# Panels of the VVD User Interface
-![VVDviewerGUI](https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual%20%5BAutosaved%5D.jpg)
+
+# Parts of the VVD User Interface
+![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas.png?raw=true)
+
+
+1. Main Tool Bar
+2. Workspace Panel
+3. Record/Export Panel
+1. Output Adjustment Panel
+5. Depth Adjustment Slider
+6. Render View Settings
+7. Render View Window
+8. Rotation
+9. Channel Properties
+10. Zoom Slider
+11. Clipping Panes Panel
+
+
 
 # File Loading and Management
 ## Opening Files
