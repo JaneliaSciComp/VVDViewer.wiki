@@ -6,17 +6,17 @@ VVD Viewer is an interactive rendering tool for visualizing confocal microscopy 
 ![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas.png?raw=true)
 
 
-1. Main Tool Bar
-2. Workspace Panel
-3. Record/Export Panel
-1. Output Adjustment Panel
-5. Depth Adjustment Slider
-6. Render View Settings
-7. Render View Window
-8. Rotation
-9. Channel Properties
-10. Zoom Slider
-11. Clipping Panes Panel
+1.  **Main Tool Bar**: Lets you open files, projects, meshes, analysis window, etc.
+2.  **Workspace Panel**: Lets you [s* elect which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window.
+3.  **Record/Export Panel**:
+4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Gamma-and-Brightness) for each channel
+5.  **Depth Adjustment Slider**: 
+6.  **Render View Settings**:
+7.  **Render View Window**: The 3D image appears here
+8.  **Rotation**: Lets you rotate the image in the Render View window.
+9.  **Channel Properties**:
+10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
+11. **Clipping Panes Panel:**
 
 
 
@@ -58,5 +58,18 @@ Three parameters can be adjusted:
 Alternatively, select **Easy Mode** to adjust all parameters at once.
 
 <img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
+
+### Zooming In and Out
+
+You can zoom in or out on the image in the Render View panel by: 
+* Using the slider to the right of the Render View panel
+* Clicking and Dragging on the Render View panel using the right mouse button 
+* Using the mouse scroll wheel when cursor is on Render View panel
+* Typing a zoom amount in the box at the bottom of the Zoom slider
+
+The percent zoom is shown in a box at the bottom of the Zoom slider. 
+
+You can set the current zoom level as the default by clicking "Save as Default" under the Zoom slider. You can then return to that zoom level by clicking the "Reset" button.
+
 
 
