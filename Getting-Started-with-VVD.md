@@ -7,7 +7,7 @@ VVD Viewer is an interactive rendering tool for visualizing confocal microscopy 
 
 
 1.  **Main Tool Bar**: Lets you open files, projects, meshes, analysis window, etc.
-2.  **Workspace Panel**: Lets you [s* elect which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window.
+2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window.
 3.  **Record/Export Panel**:
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Gamma-and-Brightness) for each channel
 5.  **Depth Adjustment Slider**: 
