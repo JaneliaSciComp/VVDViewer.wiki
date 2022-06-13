@@ -67,6 +67,8 @@ You can zoom in or out on the image in the Render View panel by:
 * Using the mouse scroll wheel when cursor is on Render View panel
 * Typing a zoom amount in the box at the bottom of the Zoom slider
 
+![Zoom slider](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Zoom.png?raw=true)
+
 The percent zoom is shown in a box at the bottom of the Zoom slider. 
 
 You can set the current zoom level as the default by clicking "Save as Default" under the Zoom slider. You can then return to that zoom level by clicking the "Reset" button.
