@@ -76,12 +76,12 @@ You can set the current zoom level as the default by clicking "Save as Default" 
 
 You can rotate the 3D image by:
 * clicking the left mouse button and dragging with the cursor positioned on the image
+* using the X, Y, and Z sliders at the bottom of the Render View window
 * typing numbers into the X, Y, and Z boxes at the bottom of the Render View window
-* using the left and right arrows next to the X, Y, and Z boxes at the bottom of the Render View window
 
-To return to the original position, click "Reset to 0" at the bottom of the Render View window.
+To return to the original position, click "Reset to 0" to the left of the X, Y, and Z sliders.
 
-![Rotation settings](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Rotation.png?raw=true)
+![Rotation sliders](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Rotation.png?raw=true)
 
 ## Repositioning image in Render View panel
 
