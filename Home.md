@@ -2,7 +2,7 @@
 
 Table of contents
 
-* tutorials/getting started
+* [Getting Started](https://github.com/JaneliaSciComp/VVDViewer/wiki/Getting-Started-with-VVD)
 
 * explanations
 
