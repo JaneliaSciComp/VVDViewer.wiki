@@ -37,6 +37,16 @@ You can hide or reveal different channels or groups by double-clicking on the li
 
 ![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
 
+## Choosing How Channels Are Combined
+
+Use the radio buttons at the top of the Render View Panel to determine how channels are displayed:
+
+![Left side of Render VIew toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
+
+* **Layered:** Channels are layered on top of each other, obscuring lower channels
+* **Depth:** Channels are rendered according to their depth values, geometrically correct
+* **Composite:** Channels are rendered individually and then blended, so deeper features can be seen
+
 
 ## Adjusting Image Gamma and Brightness
 
@@ -86,3 +96,5 @@ To return to the original position, click "Reset to 0" to the left of the X, Y, 
 ## Repositioning image in Render View panel
 
 To drag the image in the Render View window, hold down the Command key and left mouse button while dragging cursor on the panel.
+
+
