@@ -1,7 +1,4 @@
 
-VVD Viewer is an interactive rendering tool for visualizing confocal microscopy data. It combines the rendering of multi-channel volume data and polygon mesh data, allowing the properties of each dataset to be adjusted independently and quickly. The tool is designed for neurobiologists, to better visualize confocal samples stained with fluorescent markers.
-
-
 # Parts of the VVD User Interface
 ![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas.png?raw=true)
 
@@ -9,7 +6,7 @@ VVD Viewer is an interactive rendering tool for visualizing confocal microscopy 
 1.  **Main Tool Bar**: Lets you open files, projects, meshes, analysis window, etc.
 2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window.
 3.  **Record/Export Panel**:
-4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Gamma-and-Brightness) for each channel.
+4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Adjustment Slider**: 
 6.  **Render View Settings**:
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
@@ -21,7 +18,8 @@ VVD Viewer is an interactive rendering tool for visualizing confocal microscopy 
 
 
 # Opening Files
-VVD accepts volume data in the following file formats: .lsm, .oib/oif, .nrrd, .zip, .tif, n5, .h5j. Mesh; .obj, .swc, .ply
+
+VVDViewer supports 3D and 4D datasets. You can load image slices (tif), image stacks (tif stack, nrrd, h5j, czi, lsm, oib, oif), meshes (obj, swc, ply) and chunked resolution pyramids (vvd, n5).
 
 To load data into VVD, drag and drop files into the **Workspace** panel in the upper left corner of the windwo. 
 
@@ -48,25 +46,26 @@ Use the radio buttons at the top of the Render View Panel to determine how chann
 * **Composite:** Channels are rendered individually and then blended, so deeper features can be seen
 
 
-## Adjusting Image Gamma and Brightness
+## Adjusting Image Brightness and Contrast
 
-These 2D adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB).
+2D brightness and contrast adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB), unless the Link checkbox is checked, in which case each parameter is set to the same value on all channels
 
 The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
-Three parameters can be adjusted:
+Select **Easy Mode** to adjust brightness and contrast at once.
 
-**Gamma(Gam):** Left slider. This can be used to increase the visibility of dimmer signals
-
-**Luminosity (Lum):** Middle slider. This adjusts the brightness of all signals
-
-**Equalization (Eql):** This makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It can also be used to equalizes brightness across time points in 4D data sets.
-
-Alternatively, select **Easy Mode** to adjust all parameters at once.
+If you need more flexibility, deselect Easy Mode. This allows you to adjust gamma, luminosity, and equalization.
 
 <img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
+
+**Gamma(Gam):** used to increase the visibility of dimmer signals
+
+**Luminosity (Lum):** adjusts the brightness of all signals
+
+**Equalization (Eql):** makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
+
 
 ## Zooming In and Out
 
