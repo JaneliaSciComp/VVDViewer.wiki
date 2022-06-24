@@ -21,11 +21,17 @@
 
 VVDViewer supports 3D and 4D datasets. You can load image slices (tif), image stacks (tif stack, nrrd, h5j, czi, lsm, oib, oif), meshes (obj, swc, ply) and chunked resolution pyramids (vvd, n5).
 
-To load data into VVD, drag and drop files into the **Workspace** panel in the upper left corner of the windwo. 
+To load data into VVD, do one of the following:
+
+Drag and drop files into the **Workspace** panel in the upper left corner of the window. 
 
 ![](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/baa2331d3339d46f4dcaf5b89d9be9b28fbdb595/Workspace%20panel.jpg)
 
-Alternatively, select **Open Volume** from the **File** menu.
+Click "Open Volume". "Open Project", or "Open Mesh" on the **Main Tool Bar**. 
+
+Or select "Open Volume", "Open Project", or "Open Mesh" from the dropdown **File** menu.
+
+
 
 # Changing How Data Are Displayed
 
@@ -37,12 +43,12 @@ You can hide or reveal different channels or groups by double-clicking on the li
 
 ## Choosing How Channels Are Combined
 
-Use the radio buttons at the top of the Render View Panel to determine how channels are displayed:
+Use the radio buttons at the top of the **Render View** panel to determine how channels are displayed.
 
-![Left side of Render VIew toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
+![Left side of Render View toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
 
 * **Layered:** Channels are layered on top of each other, obscuring lower channels
-* **Depth:** Channels are rendered according to their depth values, geometrically correct
+* **Depth:** All channels are rendered at once according to depth in the stack, so more superficial objects obscure deeper objects
 * **Composite:** Channels are rendered individually and then blended, so deeper features can be seen
 
 
@@ -50,9 +56,9 @@ Use the radio buttons at the top of the Render View Panel to determine how chann
 
 2D brightness and contrast adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB). 
 
-If the Link checkbox is selected, each parameter is set to the same value on all channels within a group.
+If the **Link** checkbox is selected, each parameter is set to the same value on all channels within a group.
 
-The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
+The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, create a new group in **Workspace** panel by dragging and dropping the channel outside the group. 
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
@@ -90,11 +96,18 @@ You can rotate the 3D image by:
 * dragging or clicking a position on the X, Y, and Z sliders at the bottom of the Render View window
 * typing numbers into the X, Y, and Z boxes at the bottom of the Render View window
 
-To rotate the image in 45-degree increments, select the "45 increments" checkbox.
-
-To return to the original position, click "Reset to 0" to the left of the X, Y, and Z sliders.
-
 ![Rotation sliders](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Rotation.png?raw=true)
+
+
+To rotate the image in 45-degree increments, select the "45 increments" checkbox to the right of the rotation sliders.
+
+To return to the original position, click "Reset to 0" to the left of the rotation sliders.
+
+To see the center of rotation on the rendered image, click the "Center" checkbox at the top of the Render View panel. This is helpful when creating movies, but it should be unchecked if you don't want it to appear on a captured image or movie.
+
+![Center checkbox indicated on Render View panel](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/c643ccd99805f0042463f7b894567dea2b9963d0/RotationCenterCheckbox.png)
+
+
 
 ## Repositioning image in Render View panel
 
