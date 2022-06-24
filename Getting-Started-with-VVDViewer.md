@@ -48,7 +48,9 @@ Use the radio buttons at the top of the Render View Panel to determine how chann
 
 ## Adjusting Image Brightness and Contrast
 
-2D brightness and contrast adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB), unless the Link checkbox is checked, in which case each parameter is set to the same value on all channels
+2D brightness and contrast adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB). 
+
+If the Link checkbox is selected, each parameter is set to the same value on all channels within a group.
 
 The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, drag & drop the volume channel outside of the group to create a new group. 
 
@@ -85,8 +87,10 @@ You can set the current zoom level as the default by clicking "Save as Default" 
 
 You can rotate the 3D image by:
 * clicking the left mouse button and dragging with the cursor positioned on the image
-* using the X, Y, and Z sliders at the bottom of the Render View window
+* dragging or clicking a position on the X, Y, and Z sliders at the bottom of the Render View window
 * typing numbers into the X, Y, and Z boxes at the bottom of the Render View window
+
+To rotate the image in 45-degree increments, select the "45 increments" checkbox.
 
 To return to the original position, click "Reset to 0" to the left of the X, Y, and Z sliders.
 
@@ -94,6 +98,6 @@ To return to the original position, click "Reset to 0" to the left of the X, Y, 
 
 ## Repositioning image in Render View panel
 
-To drag the image in the Render View window, hold down the Command key and left mouse button while dragging cursor on the panel.
+To drag the image in the Render View window, hold down the Command key and left mouse button while dragging cursor on the window.
 
 
