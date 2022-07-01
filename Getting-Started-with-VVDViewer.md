@@ -8,7 +8,7 @@
 3.  **Record/Export Panel**:
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Adjustment Slider**: 
-6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color of image](#Changing-background-color), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
+6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color](#Changing-background-color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
 9.  **Channel Properties**:
@@ -118,6 +118,12 @@ To drag the image in the Render View window, hold down the Command key and left 
 The background color of the Render View window can be changed by clicking on the color bar next to "Background" in the Render View Settings toolbar. You can choose grayscale or color backgrounds.
 
 ![Changing the background color](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_background.png?raw=true)
+
+## Adding a Legend
+
+To add a legend to the Render View image, click "Legend" in the Render View Settings toolbar. This opens a window that allows you to choose which channels you want to indicate in the legend. Click the left circle at the top of the Legend window to close it. The legend will appear on exported images.
+
+![Adding a Legend to Image](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLegend.png?raw=true) 
 
 ## Exporting Render View Image
 
