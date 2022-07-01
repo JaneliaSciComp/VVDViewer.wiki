@@ -8,7 +8,7 @@
 3.  **Record/Export Panel**:
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Adjustment Slider**: 
-6.  **Render View Settings**:
+6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color of image](#Changing-background-color), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
 9.  **Channel Properties**:
@@ -112,5 +112,17 @@ To see the center of rotation on the rendered image, click the "Center" checkbox
 ## Repositioning image in Render View panel
 
 To drag the image in the Render View window, hold down the Command key and left mouse button while dragging cursor on the window.
+
+## Changing background color
+
+The background color of the Render View window can be changed by clicking on the color bar next to "Background" in the Render View Settings toolbar. You can choose grayscale or color backgrounds.
+
+![Changing the background color](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_background.png?raw=true)
+
+## Exporting Render View Image
+
+To save the current Render View image as a .tif file, click "Capture" on the Render View Settings toolbar.
+
+![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
 
