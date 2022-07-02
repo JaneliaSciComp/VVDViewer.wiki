@@ -8,7 +8,7 @@
 3.  **Record/Export Panel**:
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Adjustment Slider**: 
-6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color](#Changing-background-color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
+6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
 9.  **Channel Properties**:
@@ -113,7 +113,27 @@ To see the center of rotation on the rendered image, click the "Center" checkbox
 
 To drag the image in the Render View window, hold down the Command key and left mouse button while dragging cursor on the window.
 
-## Changing background color
+## Changing Image Quality and Smoothing
+
+Image quality can be altered using the Quality drop-down list in the Render View Settings panel.
+
+To smooth the image, check the Intrp box in the Render View Settings panel. With the box checked, trilinear interpolation is used to smooth the image; with it unchecked, you actual voxel values are used.
+
+## Changing 3D Projection Mode
+
+The slider marked "V. AOV." lets you change the 3D graphical projection mode. With the slider all the way to the left ("Ortho" for orthographic), everything is the same size, regardless of depth. It is good for scientific visualization with a scale bar. 
+
+Sliding the slider to 30 or 45 degrees creates a cabinet projection in which closer objects are larger than farther away objects. It is good for sensing object depth in movies. 
+
+![3D Projection Mode Setting](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_VAOV.png?raw=true)
+
+## Fly-Through Mode
+
+When the FreeFly checkbox is checked, the image appears as if the camera is inside your sample. The user can check the 3D object from inside.
+
+![FreeFly Checkbox](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_FreeFly.png?raw=true)
+
+## Changing Background Color
 
 The background color of the Render View window can be changed by clicking on the color bar next to "Background" in the Render View Settings toolbar. You can choose grayscale or color backgrounds.
 
