@@ -7,7 +7,7 @@
 2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window.
 3.  **Record/Export Panel**:
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
-5.  **Depth Adjustment Slider**: 
+5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
 6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
@@ -74,6 +74,11 @@ If you need more flexibility, deselect Easy Mode. This allows you to adjust gamm
 
 **Equalization (Eql):** makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
 
+## Making Deeper Signals Darker
+
+The Depth Attenuation Slider to the left of the Render View window lets you make deeper signals darker. Click the checkbox above the slider to turn depth attenuation on and off. Use the slider to adjust the amount of depth attenuation.
+
+![Example of Depth Attenuation](https://github.com/JaneliaSciComp/VVDViewer/blob/images/DepthAttenuationExample.jpg?raw=true)
 
 ## Zooming In and Out
 
@@ -118,6 +123,7 @@ To drag the image in the Render View window, hold down the Command key and left 
 Image quality can be altered using the Quality drop-down list in the Render View Settings panel.
 
 To smooth the image, check the Intrp box in the Render View Settings panel. With the box checked, trilinear interpolation is used to smooth the image; with it unchecked, you actual voxel values are used.
+
 
 ## Changing 3D Projection Mode
 
