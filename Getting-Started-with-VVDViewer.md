@@ -36,10 +36,9 @@ Or select "Open Volume", "Open Project", or "Open Mesh" from the dropdown **File
 # Changing How Data Are Displayed
 
 ## Selecting which data are displayed in the **Render View** window
-You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the **Workspace** panel. When lightbulb is black, channel/group is hidden. In the example below, only the red and blue channels of Group 1 are displayed in the **Render View**.
+You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the **Workspace** panel or by clicking the eye icon in the **Workspace Toolbar.** When lightbulb is black, channel/group is hidden. In the example below, only the red and blue channels of Group 1 are displayed in the **Render View**.
 
-
-![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
+![WorkspacePane_eye](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
 
 ## Choosing How Channels Are Combined
 
