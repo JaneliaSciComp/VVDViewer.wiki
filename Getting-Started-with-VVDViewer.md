@@ -38,7 +38,24 @@ Or select "Open Volume", "Open Project", or "Open Mesh" from the dropdown **File
 ## Selecting which data are displayed in the **Render View** window
 You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the **Workspace** panel or by clicking the eye icon in the **Workspace Toolbar.** When lightbulb is black, channel/group is hidden. In the example below, only the red and blue channels of Group 1 are displayed in the **Render View**.
 
-![WorkspacePane_eye](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
+![WorkspacePanel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
+
+### Workspace Toolbar Tools
+
+![Workspace toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace_Tools.png?raw=true)
+
+Click an icon to do the following (from left to right):
+
+**eye**: View or hide the selected data
+**disk**: Save original volume data
+**biscuits**: "Bake" (save) modified volume based on 3D visualization parameters in Properties panel
+**X**: Remove selected data from workspace
+**Paintbrush+**:Paint/Select 3D object across entire Z plane
+**Paintbrush(dot)**: Diffuse the selection based on the signal connectivity
+**Paintbrush–**: Unselect paintbrush
+**Broom**: Reset all selections
+**Eraser**:Delete the selected object
+**Saw**: Crop the selected object
 
 ## Choosing How Channels Are Combined
 
