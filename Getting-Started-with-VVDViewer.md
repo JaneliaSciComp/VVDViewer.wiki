@@ -13,7 +13,7 @@
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
 9.  **Channel Properties**:
 10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
-11. **Clipping Panes Panel:**
+11. **Clipping Planes Panel:**
 
 
 
