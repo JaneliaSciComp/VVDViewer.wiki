@@ -47,15 +47,26 @@ You can hide or reveal different channels or groups by double-clicking on the li
 Click an icon to do the following (from left to right):
 
 **eye**: View or hide the selected data
+
 **disk**: Save original volume data
-**biscuits**: "Bake" (save) modified volume based on 3D visualization parameters in Properties panel
+
+**biscuits**: "Bake" (save) modified volume based on 3D visualization parameters 
+in Properties panel
+
 **X**: Remove selected data from workspace
-**Paintbrush+**:Paint/Select 3D object across entire Z plane
+
+**Paintbrush+**: Paint/Select 3D object across entire Z plane
+
 **Paintbrush(dot)**: Diffuse the selection based on the signal connectivity
+
 **Paintbrush–**: Unselect paintbrush
+
 **Broom**: Reset all selections
-**Eraser**:Delete the selected object
+
+**Eraser**: Delete the selected object
+
 **Saw**: Crop the selected object
+
 
 ## Choosing How Channels Are Combined
 
