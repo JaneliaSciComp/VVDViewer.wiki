@@ -4,7 +4,7 @@
 
 
 1.  **Main Tool Bar**: Lets you open files, projects, meshes, analysis window, etc.
-2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window.
+2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window and to select parts of 3D objects in the Render View window.
 3.  **Record/Export Panel**:
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
@@ -55,17 +55,17 @@ in Properties panel
 
 **X**: Remove selected data from workspace
 
-**Paintbrush+**: Paint/Select 3D object across entire Z plane
+**Paintbrush+**: Paint/Select 3D object across the entire Z plane, with limits set in Clipping Planes panel.
 
-**Paintbrush(dot)**: Diffuse the selection based on the signal connectivity
+**Paintbrush(dot)**: Expand the selection to include connected regions
 
-**Paintbrush–**: Unselect paintbrush
+**Paintbrush–**: Unselect the selected objects
 
 **Broom**: Reset all selections
 
-**Eraser**: Delete the selected object
+**Eraser**: Delete the selected object from the channel
 
-**Saw**: Crop the selected object
+**Saw**: Move the selected object to a new channel
 
 
 ## Choosing How Channels Are Combined
