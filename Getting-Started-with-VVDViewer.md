@@ -32,11 +32,11 @@ Click "Open Volume". "Open Project", or "Open Mesh" on the **Main Tool Bar**.
 Or select "Open Volume", "Open Project", or "Open Mesh" from the dropdown **File** menu.
 
 ## Additional Options for Opening Sequential Images
-If you are opening an image z-stack, make sure the filenames end with sequential numbers, e.g. Image01.tif, Image02.tif, etc. After choosing "Open Volume" from the **Main Tool Bar** or **File** menu, click the **Options** button and select "Read a sequence as Z slices".
+If you are opening an image z-stack, make sure all files are in a single folder and the filenames end with sequential numbers, e.g. Image01.tif, Image02.tif, etc. After choosing "Open Volume" from the **Main Tool Bar** or **File** menu, select the first image and the stack, click the **Options** button, select "Read a sequence as Z slices", and then click **Open**.
 
 ![Open Options Dialog box](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Open_options.png?raw=true)
 
-If you are opening a time series, follow the steps above and select "Read a sequence as time series"
+If you are opening a time series, follow the steps above,  and select "Read a sequence as time series"
 
 You can also choose to compress data or remove blank images using the Additional Options dialog box.
 
