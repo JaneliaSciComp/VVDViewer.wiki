@@ -86,9 +86,9 @@ Use the radio buttons at the top of the **Render View** panel to determine how c
 
 ![Left side of Render View toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
 
-* **Layered:** Channels are layered on top of each other, obscuring lower channels. Determine the layering order by dragging and dropping channels in the **Workspace** panel.
-* **Depth:** All channels are rendered at once according to depth in the stack, so more superficial objects obscure deeper objects
-* **Composite:** Channels are rendered individually and then blended, so deeper features can be seen
+* **Layered:** Channels are rendered individually and layered on top of each other. Determine the layering order by dragging and dropping channels in the **Workspace** panel. All portions of the top channel will be visible, even if they are deeper in the stack than portions of lower channels.
+* **Depth:** All channels are rendered at once according to depth in the stack, so more superficial objects obscure deeper objects. Depth relationships are preserved.
+* **Composite:** Channels are rendered individually and then blended, so deeper features can be seen.
 
 
 ## Adjusting Image Brightness and Contrast
