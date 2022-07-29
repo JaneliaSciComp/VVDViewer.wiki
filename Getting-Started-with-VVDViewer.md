@@ -31,6 +31,14 @@ Click "Open Volume". "Open Project", or "Open Mesh" on the **Main Tool Bar**.
 
 Or select "Open Volume", "Open Project", or "Open Mesh" from the dropdown **File** menu.
 
+## Additional Options for Opening Sequential Images
+If you are opening an image z-stack, make sure the filenames end with sequential numbers, e.g. Image01.tif, Image02.tif, etc. After choosing "Open Volume" from the **Main Tool Bar** or **File** menu, click the **Options** button and select "Read a sequence as Z slices".
+
+![Open Options Dialog box](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Open_options.png?raw=true)
+
+If you are opening a time series, follow the steps above and select "Read a sequence as time series"
+
+You can also choose to compress data or remove blank images using the Additional Options dialog box.
 
 
 # Changing How Data Are Displayed
@@ -38,7 +46,11 @@ Or select "Open Volume", "Open Project", or "Open Mesh" from the dropdown **File
 ## Selecting which data are displayed in the **Render View** window
 You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the **Workspace** panel or by clicking the eye icon in the **Workspace Toolbar.** When lightbulb is black, channel/group is hidden. In the example below, only the red and blue channels of Group 1 are displayed in the **Render View**.
 
+
 ![WorkspacePanel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
+
+
+**Note:** You can reorder the channels by dragging and dropping to the desired position.
 
 ### Workspace Toolbar Tools
 
@@ -74,7 +86,7 @@ Use the radio buttons at the top of the **Render View** panel to determine how c
 
 ![Left side of Render View toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
 
-* **Layered:** Channels are layered on top of each other, obscuring lower channels
+* **Layered:** Channels are layered on top of each other, obscuring lower channels. Determine the layering order by dragging and dropping channels in the **Workspace** panel.
 * **Depth:** All channels are rendered at once according to depth in the stack, so more superficial objects obscure deeper objects
 * **Composite:** Channels are rendered individually and then blended, so deeper features can be seen
 
