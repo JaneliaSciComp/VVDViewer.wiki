@@ -11,7 +11,7 @@
 6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
-9.  **Channel Properties**:
+9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-Channel-Properties) of the channel selected in the **Workspace** panel
 10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
 11. **Clipping Planes Panel:**
 
@@ -78,6 +78,11 @@ in Properties panel
 **Eraser**: Delete the selected object from the channel
 
 **Saw**: Move the selected object to a new channel
+
+## Adjusting Channel Properties
+
+After selecting a channel in the Workspace Panel, ajustable channel properties  appear in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
+
 
 
 ## Choosing How Channels Are Combined
