@@ -8,7 +8,7 @@
 3.  **Record/Export Panel**:
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
-6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
+6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
 9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-Channel-Properties) of the channel selected in the **Workspace** panel
@@ -83,9 +83,9 @@ in Properties panel
 
 After selecting a channel in the Workspace Panel, ajustable channel properties  appear in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
 
+![Channel properties panel](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/919f78fb4132d67d1aee0c260e16f2ed48932ac9/PropertiesPanel.png)
 
-
-## Choosing How Channels Are Combined
+## Choosing How Channels Are Combined in the Render View Panel
 
 Use the radio buttons at the top of the **Render View** panel to determine how channels are displayed.
 
