@@ -81,9 +81,15 @@ in Properties panel
 
 ## Adjusting Channel Properties
 
-After selecting a channel in the Workspace Panel, ajustable channel properties  appear in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
+After selecting a channel in the Workspace Panel, you can adjust brightness, contrast, threshold, color, and other channel properties in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
 
 ![Channel properties panel](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/919f78fb4132d67d1aee0c260e16f2ed48932ac9/PropertiesPanel.png)
+
+**Gamma** brightens dimmer signals
+**Luminance** adjusts the brightness of all signals
+**Threshold** hides background fluorescence
+**Alpha** adjusts transparency
+
 
 ## Choosing How Channels Are Combined in the Render View Panel
 
