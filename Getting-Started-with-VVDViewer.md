@@ -98,7 +98,7 @@ After selecting a channel in the Workspace Panel, you can adjust brightness, con
 
 ## Choosing How Channels Are Combined in the Render View Panel
 
-Use the radio buttons at the top of the **Render View** panel to determine how channels are displayed. You can choose different modes for different groups of channels.
+Use the radio buttons at the top of the **Render View** panel to determine how channels are displayed. You can choose different modes for different groups of channels. For example, a group of 2 channels can be rendered in Composite mode, then layered on top of a second group.
 
 ![Left side of Render View toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
 
