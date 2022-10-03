@@ -49,8 +49,9 @@ You can hide or reveal different channels or groups by double-clicking on the li
 
 ![WorkspacePanel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
 
+**Note:** You can reorder the channels by dragging and dropping to the desired position. This will affect how the image will be rendered in Layered mode.
 
-**Note:** You can reorder the channels by dragging and dropping to the desired position.
+Remove a channel from a group by selecting it in the Workspace panel and dragging it to a different group or to the bottom of the panel. This allows you to apply different viewing parameters to different groups of channels. See [Choosing How Channels Are Combined in the Render View Panel](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel)
 
 ### Workspace Toolbar Tools
 
@@ -97,7 +98,7 @@ After selecting a channel in the Workspace Panel, you can adjust brightness, con
 
 ## Choosing How Channels Are Combined in the Render View Panel
 
-Use the radio buttons at the top of the **Render View** panel to determine how channels are displayed.
+Use the radio buttons at the top of the **Render View** panel to determine how channels are displayed. You can choose different modes for different groups of channels.
 
 ![Left side of Render View toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
 
