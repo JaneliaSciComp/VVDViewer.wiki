@@ -212,4 +212,6 @@ To save the current Render View image as a .tif file, click "Capture" on the Ren
 
 ![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
+## Clipping Planes
+
 
