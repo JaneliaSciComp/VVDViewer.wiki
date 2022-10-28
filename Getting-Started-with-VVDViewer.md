@@ -221,7 +221,7 @@ and -Z, which are also color-coded as red, magenta, green, yellow, blue, and cya
 
 ![Clipping Panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/ClippingPanel.png?raw=true) 
 
-**Sync All Chan.**: Enable clipping plane synchronization so that all channels use the same clipping plane settings.
+**Sync All Chan.**: Enable clipping plane synchronization so that all channels use the same clipping plane settings.  
 **Display Mode**: There are five display modes for clipping planes. Click the dropdown menu and choose a display mode.
 Normal. Color-coded planes with high opacity.
 Frame. Only wireframe of the planes are shown.
