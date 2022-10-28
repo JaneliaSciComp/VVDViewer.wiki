@@ -13,7 +13,7 @@
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
 9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-Channel-Properties) of the channel selected in the **Workspace** panel
 10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
-11. **Clipping Planes Panel:**
+11. **Clipping Planes Panel:**: Lets you [clip](#Clipping Planes) 3d objects along given planes in the 3d view by cutting away objects inside of the planes. 
 
 
 
@@ -213,5 +213,10 @@ To save the current Render View image as a .tif file, click "Capture" on the Ren
 ![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
 ## Clipping Planes
+When volume property settings become inadequate to reveal occluded structures of thick scans, clipping planes provide an easy
+solution. For each volume channel, a group of six clipping planes can be adjusted independently. They are +X, -X, +Y, -Y, +Z,
+and -Z, which are also color-coded as red, magenta, green, yellow, blue, and cyan, for visual distinction.
+
+![Clipping volume data](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Clipping.png?raw=true) 
 
 
