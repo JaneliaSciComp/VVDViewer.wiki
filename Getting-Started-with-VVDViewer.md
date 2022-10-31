@@ -231,6 +231,7 @@ NormalBack. Only the back planes are shown in normal mode.
   
 **Link**: The movement of two opposite clipping planes can be linked by checking this check boxes. When the space between two opposite clipping planes is reduced to one (value difference between two clipping planes becomes one), it becomes a visualization of an image section. The space between linked two opposite clipping planes can be set using the controls under link buttons. To set the width of the space, first input a number into the numeric box, and then click the button above the numeric box.
 
-**Clipping Plane Rotations**
-The group of six clipping planes can be rotated independently of the selected volume channel. There are two methods for clipping plane rotations. To directly adjust clipping plane rotations, change the rotation values using sliders or numeric boxes. To rotate clipping planes using render view rotation controls, first rotate the view to an angle, so that the user is looking straight at a desired XY plane. Then, click “Align to View” to rotate clipping planes to align with the intended XY plane. This features is useful when a scan is tilted with an angle.
+**Clipping Plane Rotations**  
+The group of six clipping planes can be rotated independently of the selected volume channel. There are two methods for clipping plane rotations. To directly adjust clipping plane rotations, change the rotation values using sliders or numeric boxes. To rotate clipping planes using render view rotation controls, first rotate the view to an angle, so that the user is looking straight at a desired XY plane. Then, click “Align to View” to rotate clipping planes to align with the intended XY plane. This features is useful when a scan is tilted with an angle.  
+**Fix**: Fix the clipping planes in the 3D view. Change the angle or position of the cross section by rotating or translating the object.  
 
