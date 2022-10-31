@@ -235,3 +235,13 @@ NormalBack. Only the back planes are shown in normal mode.
 The group of six clipping planes can be rotated independently of the selected volume channel. There are two methods for clipping plane rotations. To directly adjust clipping plane rotations, change the rotation values using sliders or numeric boxes. To rotate clipping planes using render view rotation controls, first rotate the view to an angle, so that the user is looking straight at a desired XY plane. Then, click “Align to View” to rotate clipping planes to align with the intended XY plane. This features is useful when a scan is tilted with an angle.  
 **Fix**: Fix the clipping planes in the 3D view. Change the angle or position of the cross section by rotating or translating the object.  
 **Display Planes**: Always display the clipping planes. By default, the clipping planes of selected volume channel are visualized in the 3d view only when the mouse cursor is moved into the clipping plane panel.
+  
+## Recording and Exporting movies  
+## Basic Movie Operations  
+Basic operations include axis-aligned rotations (X, Y, and Z), time frame progression (from a set of volumes organized as
+subsequent times of the same data), and alternating between a set of differing volumes.  
+**Rotation**: Rotations are available axis-aligned in the 3 primary dimensions, X, Y, and Z. The default is Y. When this option is checked, the render view will rotate the volume every frame during playback. The number inside the “Degrees” text box is the number of degrees you wish to rotate for the length of the movie. The number of degrees per frame depends on the length of the movie and the frames per second.  
+Two options are available for rotation speed control.  
+• Linear. The rotation speed is constant from the beginning to the end of a movie.  
+• Smooth. The rotation accelerates and then decelerates through the movie.  
+**Time sequence**: A time sequence is only available if you loaded one of a set of volumes in a directory that meet the time sequence convention. If you have a directory of 100 files, each labelled “image_T000.tif” through “image_T099.tif”, for example, you have a valid time sequence when your first volume to load is any 1 of the 100 files. VVDViewer will automatically check “Time Sequence / Batch” for you, set the start, end, and current times (based on the # of the file you loaded), and update the movie time slider to where this file is in the sequence.
