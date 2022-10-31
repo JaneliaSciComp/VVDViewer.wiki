@@ -5,7 +5,7 @@
 
 1.  **Main Tool Bar**: Lets you open files, projects, meshes, analysis window, etc.
 2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window and to select parts of 3D objects in the Render View window.
-3.  **Record/Export Panel**:
+3.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
 6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
