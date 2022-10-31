@@ -236,7 +236,9 @@ The group of six clipping planes can be rotated independently of the selected vo
 **Fix**: Fix the clipping planes in the 3D view. Change the angle or position of the cross section by rotating or translating the object.  
 **Display Planes**: Always display the clipping planes. By default, the clipping planes of selected volume channel are visualized in the 3d view only when the mouse cursor is moved into the clipping plane panel.
   
-## Recording and Exporting movies  
+## Recording and Exporting movies 
+The recording panel enables a user to animate certain aspects of a volume within the rendering view, and is located at the bottom left of
+the program by default. 
 ## Basic Movie Operations  
 Basic operations include axis-aligned rotations (X, Y, and Z), time frame progression (from a set of volumes organized as
 subsequent times of the same data), and alternating between a set of differing volumes.  
