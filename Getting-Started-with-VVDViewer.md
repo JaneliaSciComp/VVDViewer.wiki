@@ -227,4 +227,6 @@ Normal. Color-coded planes with high opacity.
 Frame. Only wireframe of the planes are shown.
 LowTrans. No colors are assigned to planes, which are shown with low opacity.
 LowTransBack. Only the back planes are shown with low opacity.
-NormalBack. Only the back planes are shown in normal mode.
+NormalBack. Only the back planes are shown in normal mode.  
+  
+**Link**: The movement of two opposite clipping planes can be linked by checking this check boxes. When the space between two opposite clipping planes is reduced to one (value difference between two clipping planes becomes one), it becomes a visualization of an image section. The space between linked two opposite clipping planes can be set using the controls under link buttons. To set the width of the space, first input a number into the numeric box, and then click the button above the numeric box.
