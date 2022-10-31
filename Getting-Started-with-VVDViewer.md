@@ -269,3 +269,16 @@ VVDViewer will remember and key frame the following aspects of a volume:
 • Cropping (from the Crop panel on the right of the program)  
 • Enabling and disabling visibility via the “on/off” property in the Workspace panel  
 • Channel intermixing modes (Layered, Depth, and Composite)  
+
+The columns for the key frame table are as follows: 
+ID. This is the ID number of the key. If you choose to, you may reorder keys by dragging and dropping them anywhere in the list. The ID is generated starting at 1 and increases during the runtime of VVDViewer. The ID is usually the only way to decipher between the various key frames created, unless you add a “Description” (see below).  
+Frame. This indicates at which frame this particular key is active. You may reset the currently viewed key by double clicking on that key.  
+Inbetweens. This column indicates how many frames exist between this key and the previous key. The first key in the list always has this number as zero.  
+Interpolation. This can be either “Linear”, which means between the keys, frames are exactly 1/#inbetweens steps from one key to the next, or “Smooth”, which means the frames slowly ramp up to the transition, and slowly ramp down to the end of the key frame in an “S-curve” fashion. This can be changed by clicking on the “Linear” or “Smooth”.  
+Description. This is initially empty for each frame. You can click and add your own description for each frame to help you determine which key it is.  
+
+Below the table is a list of options.  
+Default. This has a text box and a drop down menu. The text box is the number of default frames to add to each key frame when one is created. This can always be changed per key by selecting the current number on the table. The drop down is again, either “Linear” or “Smooth”. You can select the default, but may also choose what each key uses individually by clicking on the table.  
+Add. Add a new key frame to the list, saving the current rendering transformations, croppings, and channel visibilities.  
+Delete. Delete the selected key frame.  
+Delete All. Delete all of the key frames in the list.  
