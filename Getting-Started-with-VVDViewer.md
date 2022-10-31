@@ -246,4 +246,26 @@ subsequent times of the same data), and alternating between a set of differing v
 Two options are available for rotation speed control.  
 • Linear. The rotation speed is constant from the beginning to the end of a movie.  
 • Smooth. The rotation accelerates and then decelerates through the movie.  
-**Time sequence**: A time sequence is only available if you loaded one of a set of volumes in a directory that meet the time sequence convention. If you have a directory of 100 files, each labelled “image_T000.tif” through “image_T099.tif”, for example, you have a valid time sequence when your first volume to load is any 1 of the 100 files. VVDViewer will automatically check “Time Sequence / Batch” for you, set the start, end, and current times (based on the # of the file you loaded), and update the movie time slider to where this file is in the sequence.
+**Time sequence**: A time sequence is only available if you loaded one of a set of volumes in a directory that meet the time sequence convention. If you have a directory of 100 files, each labelled “image_T000.tif” through “image_T099.tif”, for example, you have a valid time sequence when your first volume to load is any 1 of the 100 files. VVDViewer will automatically check “Time Sequence / Batch” for you, set the start, end, and current times (based on the # of the file you loaded), and update the movie time slider to where this file is in the sequence.  
+The movie length is unique to the Basic tab of movie making. You can choose how long (in real seconds) you want the
+exported movie file to be.  
+
+**Batch sequence**: A batch is a set of several volumes in a directory that may or may not be related. The playback works exactly
+the same as with a time sequence, but will only have up to the number of frames that matches the number of files in the directory
+for which your first loaded volume was located. For example, if you have “volumeA.tif”, “volumeB.tif”, and “volumeC.tif”, in a
+directory, and you load “volumeA.tif”, this playback will alternate between the three files  
+
+## Advanced Key Frame Movies  
+This tab allows for much more advanced types of movies. Unfortunately, however, time and batch sequences are not available in
+combination with key frames. Instead, a user manipulates the volume manually in the render view, sets a frame, and repeats as
+many times as desired. VVDViewer then linearly or smoothly interpolates between the several key frames to playback. Because
+this tab explicitly states the number of frames between each key, there is no option to select movie length (in seconds). Only a
+FPS is necessary. You can determine the movie time by dividing the total number of frames in the table by the current FPS. For
+example, if you have 90 frames, and your FPS is 30, the movie will be 3 seconds long.  
+VVDViewer will remember and key frame the following aspects of a volume:  
+• Rotation transformations  
+• Translation transformations  
+• Scale transformations (zoom)  
+• Cropping (from the Crop panel on the right of the program)  
+• Enabling and disabling visibility via the “on/off” property in the Workspace panel  
+• Channel intermixing modes (Layered, Depth, and Composite)  
