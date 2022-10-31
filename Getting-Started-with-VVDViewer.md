@@ -283,7 +283,7 @@ Add. Add a new key frame to the list, saving the current rendering transformatio
 Delete. Delete the selected key frame.  
 Delete All. Delete all of the key frames in the list.  
 
-##Automatic Key Generation  
+## Automatic Key Generation  
 This tab allows a user to select an automatic key generation scheme from a list, and then generate key frame animations. You first choose an auto key type, then click “Generate”. Or, you can double-click an option. This brings you to the “Advanced” panel, which contains automatically generated keys. You can then interact with the automatically generated keys using the same controls provided in the “Advanced” panel. Currently, we provide three options for automatic key generation. 
 These three options are:  
 **Channel Combination nC1**. It sets a key for each isolated channel within a multi-channel data set. You can browse each channel individually with this setting.  
