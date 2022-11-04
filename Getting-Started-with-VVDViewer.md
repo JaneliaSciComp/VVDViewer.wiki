@@ -206,13 +206,13 @@ To add a legend to the Render View image, click "Legend" in the Render View Sett
 
 ![Adding a Legend to Image](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLegend.png?raw=true) 
 
-## Exporting Render View Image
+# Exporting Render View Image
 
 To save the current Render View image as a .tif file, click "Capture" on the Render View Settings toolbar.
 
 ![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
-## Clipping Planes
+# Clipping Planes
 When volume property settings are inadequate to reveal occluded structures of thick scans, clipping planes provide an easy solution. For each volume channel, a group of six clipping planes can be adjusted independently. They are +X, -X, +Y, -Y, +Z, and -Z, which are  color-coded  red, magenta, green, yellow, blue, and cyan.
 
 ![Clipping volume data](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Clipping.png?raw=true) 
@@ -234,7 +234,7 @@ The group of six clipping planes can be rotated independently of the selected vo
 **Fix**: Fix the clipping planes in the 3D view. Change the angle or position of the cross section by rotating or translating the object.  
 **Display Planes**: Always display the clipping planes. By default, the clipping planes of selected volume channel are visualized in the 3d view only when the mouse cursor is moved into the clipping plane panel.
   
-## Recording and Exporting movies 
+# Recording and Exporting movies 
 The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view.
  
 ## Basic Movie Operations
