@@ -213,9 +213,7 @@ To save the current Render View image as a .tif file, click "Capture" on the Ren
 ![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
 ## Clipping Planes
-When volume property settings become inadequate to reveal occluded structures of thick scans, clipping planes provide an easy
-solution. For each volume channel, a group of six clipping planes can be adjusted independently. They are +X, -X, +Y, -Y, +Z,
-and -Z, which are also color-coded as red, magenta, green, yellow, blue, and cyan, for visual distinction.
+When volume property settings are inadequate to reveal occluded structures of thick scans, clipping planes provide an easy solution. For each volume channel, a group of six clipping planes can be adjusted independently. They are +X, -X, +Y, -Y, +Z, and -Z, which are  color-coded  red, magenta, green, yellow, blue, and cyan.
 
 ![Clipping volume data](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Clipping.png?raw=true) 
 
@@ -223,11 +221,11 @@ and -Z, which are also color-coded as red, magenta, green, yellow, blue, and cya
 
 **Sync All Chan.**: Enable clipping plane synchronization so that all channels use the same clipping plane settings.  
 **Display Mode**: There are five display modes for clipping planes. Click the dropdown menu and choose a display mode.  
-Normal. Color-coded planes with high opacity.  
-Frame. Only wireframe of the planes are shown.  
-LowTrans. No colors are assigned to planes, which are shown with low opacity.  
-LowTransBack. Only the back planes are shown with low opacity.  
-NormalBack. Only the back planes are shown in normal mode.  
+• Normal: Color-coded planes with high opacity.  
+• Frame: Only wireframe of the planes are shown.  
+• LowTrans: No colors are assigned to planes, which are shown with low opacity.  
+• LowTransBack: Only the back planes are shown with low opacity.  
+• NormalBack: Only the back planes are shown in normal mode.  
   
 **Link**: The movement of two opposite clipping planes can be linked by checking this check boxes. When the space between two opposite clipping planes is reduced to one (value difference between two clipping planes becomes one), it becomes a visualization of an image section. The space between linked two opposite clipping planes can be set using the controls under link buttons. To set the width of the space, first input a number into the numeric box, and then click the button above the numeric box.
 
@@ -237,27 +235,28 @@ The group of six clipping planes can be rotated independently of the selected vo
 **Display Planes**: Always display the clipping planes. By default, the clipping planes of selected volume channel are visualized in the 3d view only when the mouse cursor is moved into the clipping plane panel.
   
 ## Recording and Exporting movies 
-The recording panel enables a user to animate certain aspects of a volume within the rendering view, and is located at the bottom left of
-the program by default. 
-## Basic Movie Operations  
-Basic operations include axis-aligned rotations (X, Y, and Z), time frame progression (from a set of volumes organized as
-subsequent times of the same data), and alternating between a set of differing volumes.  
-**Rotation**: Rotations are available axis-aligned in the 3 primary dimensions, X, Y, and Z. The default is Y. When this option is checked, the render view will rotate the volume every frame during playback. The number inside the “Degrees” text box is the number of degrees you wish to rotate for the length of the movie. The number of degrees per frame depends on the length of the movie and the frames per second.  
+The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view.
+ 
+## Basic Movie Operations
+  
+The operations available under the **Basic** tab of the **Record/Export** panel include axis-aligned rotations (X, Y, and Z), time frame progression (from a set of volumes organized as the same data over time), and alternation between a set of differing volumes.
+  
+**Rotation**: Rotations around the 3 primary axis (X, Y, and Z) are possible. The default is Y. When this option is checked, the render view will rotate the volume a particular number of degrees with every frame during playback. The number in the “Degrees” text box is the total number of degrees the volume will be rotated during entire movie. The number of degrees of rotation from one frame to the next depends on the length of the movie and the number of frames per second.  
 Two options are available for rotation speed control.  
 • Linear. The rotation speed is constant from the beginning to the end of a movie.  
-• Smooth. The rotation accelerates and then decelerates through the movie.  
+• Smooth. The rotation accelerates and then decelerates through the movie.
+  
 **Time sequence**: A time sequence is only available if you loaded one of a set of volumes in a directory that meet the time sequence convention. If you have a directory of 100 files, each labelled “image_T000.tif” through “image_T099.tif”, for example, you have a valid time sequence when your first volume to load is any 1 of the 100 files. VVDViewer will automatically check “Time Sequence / Batch” for you, set the start, end, and current times (based on the # of the file you loaded), and update the movie time slider to where this file is in the sequence.  
-The movie length is unique to the Basic tab of movie making. You can choose how long (in real seconds) you want the
+The movie length is unique to the Basic tab of the **Record/Export** panel. You can choose how long (in real seconds) you want the
 exported movie file to be.  
 
 **Batch sequence**: A batch is a set of several volumes in a directory that may or may not be related. The playback works exactly
 the same as with a time sequence, but will only have up to the number of frames that matches the number of files in the directory
-for which your first loaded volume was located. For example, if you have “volumeA.tif”, “volumeB.tif”, and “volumeC.tif”, in a
-directory, and you load “volumeA.tif”, this playback will alternate between the three files  
+where your first loaded volume was located. For example, if you have “volumeA.tif”, “volumeB.tif”, and “volumeC.tif”, in a
+directory, and you load “volumeA.tif”, this playback will alternate between the three files.
 
 ## Advanced Key Frame Movies  
-This tab allows for much more advanced types of movies. Unfortunately, however, time and batch sequences are not available in
-combination with key frames. Instead, a user manipulates the volume manually in the render view, sets a frame, and repeats as
+The **Advanced** tab of the **Record/Export** panel allows much more advanced types of movies. Unfortunately, however, time and batch sequences are not available in combination with key frames. Instead, a user manipulates the volume manually in the render view, sets a frame, and repeats as
 many times as desired. VVDViewer then linearly or smoothly interpolates between the several key frames to playback. Because
 this tab explicitly states the number of frames between each key, there is no option to select movie length (in seconds). Only a
 FPS is necessary. You can determine the movie time by dividing the total number of frames in the table by the current FPS. For
@@ -284,18 +283,17 @@ Delete. Delete the selected key frame.
 Delete All. Delete all of the key frames in the list.  
 
 ## Automatic Key Generation  
-This tab allows a user to select an automatic key generation scheme from a list, and then generate key frame animations. You first choose an auto key type, then click “Generate”. Or, you can double-click an option. This brings you to the “Advanced” panel, which contains automatically generated keys. You can then interact with the automatically generated keys using the same controls provided in the “Advanced” panel. Currently, we provide three options for automatic key generation. 
+The **Auto Key** tab allows you to select an automatic key generation scheme from a list, and then generate key frame animations. You first choose an auto key type, then click “Generate”. Or, you can double-click an option. This brings you to the “Advanced” panel, which contains automatically generated keys. You can then interact with the automatically generated keys using the same controls provided in the “Advanced” panel. Currently, we provide three options for automatic key generation. 
 These three options are:  
 **Channel Combination nC1**. It sets a key for each isolated channel within a multi-channel data set. You can browse each channel individually with this setting.  
 **Channel Combination nC2**. It sets a key for each two-channel pair within a multi-channel data set. You can use this function to visualize colocalization regions between any two-channel combinations.  
 **Channel Combination nC3**. Similar to nC2, it sets a key for each triple-channel combination. You can use this setting to visualize all colocalization cases of three channels.  
 
 ## Frame Cropping
-This tab allows a user to crop what is captured in the rendering frame to a smaller area. Often, the important data is not covering
-the whole render view. Recording the whole frame, including a lot of empty space, can be wasteful and make a movie larger than
-necessary. When enable cropping is selected, you will see a yellow rectangle in the render frame indicating the pixels that will be
-read and used in the movie file. The yellow rectangle is automatically based on the area that is covered by data. The “Center X” and “Y” fields allow you to modify where the center of the movie will take place in pixel
-coordinates. In addition, you can modify the “Size Width” and “Height”. The yellow box will not be in the output, but will remain
-visible if “Enable Cropping” is selected. The “Reset” button recalculates the cropping region, if you have rotated, zoomed, or
-panned the view. The cropping square does not resize with the program window as you resize it on your computer, but you can
+Often, the important data do not cover the whole render view. Recording the whole frame, including a lot of empty space, can be wasteful and make a movie larger than necessary. The **Cropping** tab allows you to crop what is captured in the rendering frame to a smaller area.  
+
+When "Enable cropping" is selected, you will see a yellow rectangle in the render frame indicating the pixels that will be used in the movie file. The yellow rectangle is set automatically, based on the area that is covered by data. 
+
+The “Center X” and “Y” fields allow you to modify where the center of the movie will be in pixel coordinates. In addition, you can modify the “Size Width” and “Height”. The yellow box will not be in the output, but will remain visible if “Enable Cropping” is selected. 
+The “Reset” button recalculates the cropping region, if you have rotated, zoomed, or panned the view. The cropping square does not resize with the program interface window as you resize it on your computer, but you can
 click “Reset” to get the snug cropping region back in the render view. 
