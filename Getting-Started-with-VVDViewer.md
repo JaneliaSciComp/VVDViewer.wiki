@@ -213,23 +213,39 @@ To save the current Render View image as a .tif file, click "Capture" on the Ren
 ![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
 # Clipping Planes
-When volume property settings are inadequate to reveal occluded structures of thick scans, clipping planes provide an easy solution. For each volume channel, a group of six clipping planes can be adjusted independently. They are +X, -X, +Y, -Y, +Z, and -Z, which are  color-coded  red, magenta, green, yellow, blue, and cyan.
+
+Clipping planes allow you visualize small sections of your rendered volume at a time. For example, it lets you see individual slices of a z-stack. Clipping panes can be useful when volume property settings are inadequate to reveal occluded structures in thick stacks. For each volume channel, a group of six clipping planes can be adjusted independently. 
 
 ![Clipping volume data](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Clipping.png?raw=true) 
 
 ![Clipping Panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/ClippingPanel.png?raw=true) 
 
-**Sync All Chan.**: Enable clipping plane synchronization so that all channels use the same clipping plane settings.  
-**Display Mode**: There are five display modes for clipping planes. Click the dropdown menu and choose a display mode.  
-• Normal: Color-coded planes with high opacity.  
-• Frame: Only wireframe of the planes are shown.  
-• LowTrans: No colors are assigned to planes, which are shown with low opacity.  
-• LowTransBack: Only the back planes are shown with low opacity.  
-• NormalBack: Only the back planes are shown in normal mode.  
-  
-**Link**: The movement of two opposite clipping planes can be linked by checking this check boxes. When the space between two opposite clipping planes is reduced to one (value difference between two clipping planes becomes one), it becomes a visualization of an image section. The space between linked two opposite clipping planes can be set using the controls under link buttons. To set the width of the space, first input a number into the numeric box, and then click the button above the numeric box.
+## Controls in the Clipping Planes panel
 
-**Clipping Plane Rotations**  
+The following controls are present in the Clipping Planes panel, from top to bottom:
+
+**Sync All Chan.**: When this box is checked, all channels use the same clipping plane settings. 
+ 
+**Display Mode**: This drop-down list allows you to change how the frame appears in the **Render View** window. 
+• Normal: Color-coded planes with high opacity.  
+• Frame: Only the frame of the planes are shown.  
+• LowTrans: Planes are shown with low opacity, not color-coded.  
+• LowTransBack: Only the back planes are shown with low opacity.  
+• NormalBack: Only the back planes are shown, color-coded as in normal mode.  
+
+**X, Y, and Z sliders**: These sliders set the positions of the opposite edges of the clipping planes (+X, -X, +Y, -Y, +Z, and -Z, which are  color-coded  red, magenta, green, yellow, blue, and cyan.). You can also set the locations of the edges by typing numbers into the boxes above and below the sliders. For X and Y, the numbers are voxel numbers; for Z, the numbers are slice numbers. Note, when clipping planes are reset, the numbers in the boxes below the sliders shows the total number of voxels in the X and Y dimensions and the number of slices in the Z dimension.  
+
+**Example:** If the Z+ slider is set to 10 and the Z- slider is set to 20, only slices 10-20 of the image stack will be shown. Set the difference to 1 to visualize a single image from the stack.
+  
+**Link**: When this box is checked, moving the sliders moves the two opposite clipping planes at the same time. This allows you to quickly scan through all sections in the volume, e.g., to quickly see an entire stack, one slice at a time.
+
+**Reset Clips**: Click this button to remove all clipping planes
+
+**XZ, YZ, and XY buttons**:These buttons and the number boxes below them provide a quick way to set the distance between opposite clipping planes. To set the width of the space, first type a number into the text box, then click the button above the numeric box. When you click the **XZ**, **YZ**, or **XY** button, the **Link** box will automatically be checked. You can then use the sliders to change the position of the section.
+
+**Example**: If you type "1" in the box below **XY**, then click **XY**, a single slice from the middle of the volume stack will be displayed in the Render View window. The **Link** box is checked, so if you move the Z sliders, you can quickly scroll through the image stack.
+
+## Clipping Plane Rotations  
 The group of six clipping planes can be rotated independently of the selected volume channel. There are two methods for clipping plane rotations. To directly adjust clipping plane rotations, change the rotation values using sliders or numeric boxes. To rotate clipping planes using render view rotation controls, first rotate the view to an angle, so that the user is looking straight at a desired XY plane. Then, click “Align to View” to rotate clipping planes to align with the intended XY plane. This features is useful when a scan is tilted with an angle.  
 **Fix**: Fix the clipping planes in the 3D view. Change the angle or position of the cross section by rotating or translating the object.  
 **Display Planes**: Always display the clipping planes. By default, the clipping planes of selected volume channel are visualized in the 3d view only when the mouse cursor is moved into the clipping plane panel.
