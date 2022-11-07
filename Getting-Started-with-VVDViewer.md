@@ -245,10 +245,12 @@ The following controls are present in the Clipping Planes panel, from top to bot
 
 **Example**: If you type "1" in the box below **XY**, then click **XY**, a single slice from the middle of your volume stack will be displayed in the **Render View** window. The **Link** box is checked, so if you move the Z sliders, you can quickly scroll through the image stack.
 
-## Clipping Plane Rotations  
-The group of six clipping planes can be rotated independently of the selected volume channel. There are two methods for clipping plane rotations. To directly adjust clipping plane rotations, change the rotation values using sliders or numeric boxes. To rotate clipping planes using render view rotation controls, first rotate the view to an angle, so that the user is looking straight at a desired XY plane. Then, click “Align to View” to rotate clipping planes to align with the intended XY plane. This features is useful when a scan is tilted with an angle.  
-**Fix**: Fix the clipping planes in the 3D view. Change the angle or position of the cross section by rotating or translating the object.  
-**Display Planes**: Always display the clipping planes. By default, the clipping planes of selected volume channel are visualized in the 3d view only when the mouse cursor is moved into the clipping plane panel.
+### Clipping Plane Rotations
+Rotating the clipping planes is useful when a scan is tilted at an angle.  
+The group of six clipping planes can be rotated independently of the selected volume channel. 
+There are two methods for clipping plane rotations. To directly adjust clipping plane rotations, change the rotation values using sliders or numeric boxes. To rotate clipping planes using rotation controls in the **Render View** panel, first rotate the view to an angle, so that the user is looking straight at a desired XY plane. Then, click “**Align to View**” to rotate clipping planes to align with the intended XY plane. 
+**Fix**: When this box is checked, the clipping planes remain in the same place in the **Render View** panel. Then you can see different cross sections of the rendered volume by rotating or translating the object in the **Render View** panel.  
+**Display Planes**: When this box is checked, the clipping planes are always visible in the **Render View** window. If it is unchecked, the clipping planes of the selected volume channel are only visible when the mouse cursor is hovered over the **Clipping Planes** panel.
   
 # Recording and Exporting Movies 
 The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view.
