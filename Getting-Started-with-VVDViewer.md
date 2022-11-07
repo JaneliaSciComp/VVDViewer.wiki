@@ -11,11 +11,11 @@
 6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
-9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-Channel-Properties) of the channel selected in the **Workspace** panel
+9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
 10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
 11. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
 
-
+ 
 
 # Opening Files
 
@@ -82,17 +82,39 @@ in Properties panel
 
 ## Adjusting Channel Properties
 
-After selecting a channel in the Workspace Panel, you can adjust brightness, contrast, threshold, color, and other channel properties in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
+After selecting a channel in the **Workspace** panel, you can adjust brightness, contrast, threshold, color, and other channel properties in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
 
 ![Channel properties panel](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/919f78fb4132d67d1aee0c260e16f2ed48932ac9/PropertiesPanel.png)
 
-**Gamma** brightens dimmer signals
+**Gamma**: Brightens dimmer signals without saturating already bright signals
 
-**Luminance** adjusts the brightness of all signals
+**Saturation Point**: Sets all intensity values greater than the
+set value the highest intensity.
 
-**Threshold** hides background fluorescence
+**Luminance**: adjusts the brightness of all signals
 
-**Alpha** adjusts transparency
+**Alpha**: adjusts transparency. This needs to be unchecked during 2D slice rendering. 
+
+**Shading**: enhances 3D appearance by adding shading effect
+
+**Color** allows you to change the color of the channel. There are three options: 
+• Enter values (0-255) for R, G, B (e.g., "255, 0, 0" for red)
+• Select all three numbers and replace with "w" for white, "p" for purple, "r" for red, "g" for green, or "b" for blue
+• Double-click on the color bar to open the color picker window
+
+**Extract Boundary**: This function is good for adjusting the brightness of  background tissue so it doesn't obscure internal signals (e.g., labeled cells)  
+
+**Threshold**: Left slider clips signals below the set value, e.g. to  hide background fluorescence. Right slider clips signals above the set value.
+
+**Shadow / Light**: When the box is checked, this slider enhances the 3D effect
+
+**Sample Rate**: Too high will lead to slower rendering speed, too low generates moire pattern. 0.27 is usually a good balance.
+
+**Colormap**: When the box is checked signal intensity is indicated with color heat map. Sliders allow you to adjust the color range.
+
+**X**, **Y**, and **Z** text boxes: These numbers indicate the voxel size in microns. These numbers are used to determine the scale bar length.
+
+**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image.
 
 
 
