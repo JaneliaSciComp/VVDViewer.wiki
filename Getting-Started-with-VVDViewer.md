@@ -13,7 +13,7 @@
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
 9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-Channel-Properties) of the channel selected in the **Workspace** panel
 10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
-11. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes in the 3d view by cutting away objects inside of the planes. 
+11. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
 
 
 
