@@ -1,5 +1,5 @@
 
-# Parts of the VVDViewer User Interface
+## Parts of the VVDViewer User Interface
 ![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas.png?raw=true)
 
 
