@@ -16,10 +16,12 @@
 11. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
 
  
-# Main Tool Bar
+## Main Tool Bar
+
 ![Main tool bar](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/a10a5d5ce5d9fb60fb11df0f9892b6f49c6af788/MainToolBar_alone.png)
 
-From the main tool bar you can:
+From the **Main Tool Bar** you can:
+
 • **Open Volume** data, e.g., image stacks
 
 • **Open Project** previously saved in VVDViewer (.vrp files)
