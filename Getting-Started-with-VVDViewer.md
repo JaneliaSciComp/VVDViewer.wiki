@@ -3,7 +3,7 @@
 ![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas.png?raw=true)
 
 
-1.  **Main Tool Bar**: Lets you open files, projects, meshes, analysis window, etc.
+1.  [**Main Tool Bar**](#Main-Tool-Bar): Lets you open files, projects, meshes, analysis window, etc.
 2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window and to select parts of 3D objects in the Render View window.
 3.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
@@ -16,6 +16,32 @@
 11. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
 
  
+# Main Tool Bar
+![Main tool bar](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/a10a5d5ce5d9fb60fb11df0f9892b6f49c6af788/MainToolBar_alone.png)
+
+From the main tool bar you can:
+• **Open Volume** data, e.g., image stacks
+
+• **Open Project** previously saved in VVDViewer (.vrp files)
+
+• **Save Project** with the current rendering settings
+
+• Create **New View** of data by opening a new rendering window, allowing side-by-side comparisons. The panels checked below are shown in the image at the top of this screen:
+
+![Show/Hide UI](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/7d6225b3bb691b32ee6c46a1e418f6ba24493cec/Show_Hide_UI.png)
+
+• **Open Mesh** file (.obj, .swc, .ply)
+
+• Open **Analyze** panel for doing 3D segmentation, volume calculations, and measurements
+
+• Use **PlugIns** for using Neuron Annotator, NBLAST, and Fiji in VVDviewer. Please contact Hideo  (otsunah@janelia.hhmi.org) for support
+
+• Open **Settings** window.
+
+
+
+
+
 
 # Opening Files
 
