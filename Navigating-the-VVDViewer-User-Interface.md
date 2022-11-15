@@ -142,7 +142,7 @@ set value the highest intensity.
 
 **X**, **Y**, and **Z** text boxes: These numbers indicate the voxel size in microns. These numbers are used to determine the scale bar length.
 
-**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image.
+**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Select the number of decimal places using the "Digit" drop-down list. If you check "Fix Length", the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
 
 
 
