@@ -112,7 +112,9 @@ in Properties panel
 
 After selecting a channel in the **Workspace** panel, you can adjust brightness, contrast, threshold, color, and other channel properties in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
 
-![Channel properties panel](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/919f78fb4132d67d1aee0c260e16f2ed48932ac9/PropertiesPanel.png)
+**Parameters on Left Side of Properties panel:**
+
+![Left side of Properties window](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelLeft.png?raw=true)
 
 **Gamma**: Brightens dimmer signals without saturating already bright signals
 
@@ -130,6 +132,14 @@ set value the highest intensity.
 • Select all three numbers and replace with "w" for white, "p" for purple, "r" for red, "g" for green, or "b" for blue
 • Double-click on the color bar to open the color picker window
 
+**X**, **Y**, and **Z** text boxes: These numbers indicate the voxel size in microns. These numbers are used to determine the scale bar length.
+
+**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Scale bar options continue on the right side of the Properties panel (see image below). Select the number of decimal places using the "Digit" drop-down list. If you check "Fix Length", the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
+
+**Parameters on Right Side of Properties panel:**
+
+![Right side of Properties panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelRight.png?raw=true)
+
 **Extract Boundary**: This function is good for adjusting the brightness of  background tissue so it doesn't obscure internal signals (e.g., labeled cells)  
 
 **Threshold**: Left slider clips signals below the set value, e.g. to  hide background fluorescence. Right slider clips signals above the set value.
@@ -139,10 +149,6 @@ set value the highest intensity.
 **Sample Rate**: Too high will lead to slower rendering speed, too low generates moire pattern. 0.27 is usually a good balance.
 
 **Colormap**: When the box is checked signal intensity is indicated with color heat map. Sliders allow you to adjust the color range.
-
-**X**, **Y**, and **Z** text boxes: These numbers indicate the voxel size in microns. These numbers are used to determine the scale bar length.
-
-**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Select the number of decimal places using the "Digit" drop-down list. If you check "Fix Length", the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
 
 
 
