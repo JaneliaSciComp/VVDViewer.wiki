@@ -108,11 +108,36 @@ in Properties panel
 
 **Saw**: Move the selected object to a new channel
 
-## Adjusting Channel Properties
+
+## Adjusting 2D Image Brightness and Contrast
+
+2D brightness and contrast adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB). 
+
+If the **Link** checkbox is selected, each parameter is set to the same value on all channels within a group.
+
+The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, create a new group in **Workspace** panel by dragging and dropping the channel outside the group. 
+
+![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
+
+Select **Easy Mode** to adjust brightness and contrast at once.
+
+If you need more flexibility, deselect Easy Mode. This allows you to adjust gamma, luminosity, and equalization.
+
+<img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
+
+**Gamma(Gam):** used to increase the visibility of dimmer signals
+
+**Luminosity (Lum):** adjusts the brightness of all signals
+
+**Equalization (Eql):** makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
+
+## Adjusting 3D Channel Properties
 
 After selecting a channel in the **Workspace** panel, you can adjust brightness, contrast, threshold, color, and other channel properties in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
 
 **Parameters on Left Side of Properties panel:**
+
+**Note:** Adjusting these properties will affect 3D segmentation results.
 
 ![Left side of Properties window](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelLeft.png?raw=true)
 
@@ -161,29 +186,6 @@ Use the radio buttons at the top of the **Render View** panel to determine how c
 * **Layered:** Channels are rendered individually and layered on top of each other. Determine the layering order by dragging and dropping channels in the **Workspace** panel. All portions of the top channel will be visible, even if they are deeper in the stack than portions of lower channels.
 * **Depth:** All channels are rendered at once according to depth in the stack, so more superficial objects obscure deeper objects. Depth relationships are preserved.
 * **Composite:** Channels are rendered individually and then blended, so deeper features can be seen.
-
-
-## Adjusting Image Brightness and Contrast
-
-2D brightness and contrast adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB). 
-
-If the **Link** checkbox is selected, each parameter is set to the same value on all channels within a group.
-
-The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, create a new group in **Workspace** panel by dragging and dropping the channel outside the group. 
-
-![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
-
-Select **Easy Mode** to adjust brightness and contrast at once.
-
-If you need more flexibility, deselect Easy Mode. This allows you to adjust gamma, luminosity, and equalization.
-
-<img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
-
-**Gamma(Gam):** used to increase the visibility of dimmer signals
-
-**Luminosity (Lum):** adjusts the brightness of all signals
-
-**Equalization (Eql):** makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
 
 ## Making Deeper Signals Darker
 
