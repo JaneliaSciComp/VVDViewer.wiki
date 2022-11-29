@@ -6,7 +6,7 @@ With VVDViewer, you get excellent rendering quality with three different render 
 
 This wiki explains the features of VVDViewer and provides tips for getting the most out of the software.
 
-* Getting Started
+* [**Getting Started**](#Main-Tool-Bar)
 
 * Analysis Tools
 
