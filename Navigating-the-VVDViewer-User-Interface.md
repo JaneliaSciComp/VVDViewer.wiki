@@ -111,7 +111,36 @@ in Properties panel
 
 ### Workspace Pop-Up Menus
 
+Right click on any group or channel to reveal a pop-up menu:
+
 ![Group and Channel Pop-up menu](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/3a3c3eac3e1bf5ef4d3f8259bd352ac52262c4c0/WorkspaceRightMouseClick.png)
+
+For a group, you can:
+
+**Toggle the Visibility** of the group in the Render View window
+
+**Rename** the group
+
+**Collapse** or **Expand** the group to hide or reveal individual channels in the Workspace panel
+
+**Randomize the Colors** used for each channel in the Render View window
+
+**Add Volume Group**, that is create a new group in the Workspace panel
+
+**Delete** the group from this project
+
+
+For a channel you can:
+
+**Toggle the Visibility** of the channel in the Render View window
+
+**Rename** the channel
+
+**Duplicate** the channel
+
+**Save** the channel volume
+
+**Save the Segmented Volume**
 
 
 
