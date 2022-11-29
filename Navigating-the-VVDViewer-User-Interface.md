@@ -4,7 +4,7 @@
 
 
 1.  [**Main Tool Bar**](#Main-Tool-Bar): Lets you open files, projects, meshes, analysis window, etc.
-2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window and to select parts of 3D objects in the Render View window.
+2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. You can use the tools in the toolbar to [select 3D objects](#Workspace-Toolbar-Tools) by mousing over the image in Render View window. And [right-clicking](#Workspace-Pop-Up-Menu) on a channel in the works space panel reveals a menu with more options.
 3.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
 5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
@@ -107,6 +107,13 @@ in Properties panel
 **Eraser**: Delete the selected object from the channel
 
 **Saw**: Move the selected object to a new channel
+
+
+### Workspace-Pop-Up-Menu
+
+![Group and Channel Pop-up menu](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/3a3c3eac3e1bf5ef4d3f8259bd352ac52262c4c0/WorkspaceRightMouseClick.png)
+
+
 
 
 ## Adjusting 2D Image Brightness and Contrast
