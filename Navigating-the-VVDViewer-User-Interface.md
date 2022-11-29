@@ -11,7 +11,7 @@
 6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
 8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
-9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
+9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-3D-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
 10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
 11. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
 
@@ -159,7 +159,7 @@ set value the highest intensity.
 
 **X**, **Y**, and **Z** text boxes: These numbers indicate the voxel size in microns. These numbers are used to determine the scale bar length.
 
-**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Scale bar options continue on the right side of the Properties panel (see image below). Select the number of decimal places using the "Digit" drop-down list. If you check "Fix Length", the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
+**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Scale bar options continue on the right side of the Properties panel (see image below). Select the number of decimal places using the **"Digit"** drop-down list. If you check **"Fix Length"**, the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
 
 **Parameters on Right Side of Properties panel:**
 
@@ -174,6 +174,18 @@ set value the highest intensity.
 **Sample Rate**: Too high will lead to slower rendering speed, too low generates moire pattern. 0.27 is usually a good balance.
 
 **Colormap**: When the box is checked signal intensity is indicated with color heat map. Sliders allow you to adjust the color range.
+
+**Mask**: If you have selected an object with the [paintbrush tool](#Workspace-Toolbar-Tools). you can hide the unselected portion of the image by checking **"Hide Outside"** checkbox or hide the selected portion by checking the **"Hide Inside"** checkbox.
+
+**Group**: Check boxes to synchronize parameters across all channels in a Group defined in the Workspace Panel. **"Sync"** synchronizes parameters in the Properties panel; **"Sync Spacings"** synchronizes voxel size; **"Depth"** shows Depth mode rendering within a group. This function is good to combine with [Layered mode rendering](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel). Set background channel as lower layer, then multi-channels signals are upper layer in different group with this Depth rendering.
+
+**Checkboxes on the far right of the Properties Panel:**
+**:Inv:** Inverts rendering of signals intensity
+**:Index:** Shows a multi-color image that is based on different signal intensity
+**MIP:** Shows maximum intensity projection
+**Smoothing:** Applies a saddle smoothing filter. This filter is good for deleting voxel lattice pattern from the 0 degree rendering 
+
+
 
 
 
