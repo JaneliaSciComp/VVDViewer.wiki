@@ -88,30 +88,32 @@ Remove a channel from a group by selecting it in the Workspace panel and draggin
 
 ### Workspace Toolbar Tools
 
+The toolbar at the top of the **Workspace** panel partially duplicates tools found in the **Paint Brush** tab of the **Analyze** window (opened from the Main Tool Bar). This allows quick selection (segmentation) of objects of interest in the 3D image.
+
 ![Workspace toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace_Tools.png?raw=true)
 
 Click an icon to do the following (from left to right):
 
-**eye**: View or hide the selected data
+**eye**: View or hide the selected object
 
 **disk**: Save original volume data
 
 **biscuits**: "Bake" (save) modified volume based on 3D visualization parameters 
-in Properties panel
+in **Properties** panel
 
 **X**: Remove selected data from workspace
 
-**Paintbrush+**: Paint/Select 3D object across the entire Z plane, with limits set in Clipping Planes panel.
+**Paintbrush+**: Lets you select 3D object across the entire Z plane, within limits set in Clipping Planes panel. Brush properties and selection settings can be adjusted in the Analyze window
 
-**Paintbrush(dot)**: Expand the selection to include connected regions
+**Paintbrush(dot)**: Lets you expand the selection to include connected regions
 
-**Paintbrush–**: Unselect the selected objects
+**Paintbrush–**: Lets you unselect the selected objects
 
-**Broom**: Reset all selections
+**Broom**: Resets all selections
 
-**Eraser**: Delete the selected object from the channel
+**Eraser**: Deletes the selected object from the channel
 
-**Saw**: Move the selected object to a new channel
+**Saw**: Moves the selected object to a new channel
 
 
 ### Workspace Pop-Up Menus
