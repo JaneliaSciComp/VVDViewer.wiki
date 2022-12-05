@@ -143,13 +143,40 @@ For a channel you can:
 
 **Rename** the channel
 
-**Duplicate** the channel
+**Duplicate** the channel in the Workspace panel
 
 **Save** the channel volume
 
-**Save the Segmented Volume**
+After selecting a 3D object with the paintbrushes in the toolbar or the Analyze window. you can use the pop-up menu to: 
 
+**Save 3D Painted Region** as a tif stack or .nrrd file
 
+**Show Entire Volume**, **Show Only Inside of Mask**, or **Show Only Outside of Mask**
+
+**Export Mask**
+
+**Import Mask**
+
+**Bake**, that is, save the modified volume based on 3D visualization parameters 
+in **Properties** panel
+
+**Isolate**
+
+**Show All**
+
+**Flip Horizontally**
+
+**Flip Vertically**
+
+In addition you can:
+
+**Randomize the Colors** used for each channel in the Render View window
+
+**Add Volume Group**, that is create a new group in the Workspace panel
+
+**Delete** the channel from this project
+
+and open **Analyze**,  **Information**, **Components & Tracking**, **Noise Reduction**, **Counting and Volume**, **Colocalization Analysis**, and **Convert** windows
 
 
 ## Adjusting 2D Image Brightness and Contrast
