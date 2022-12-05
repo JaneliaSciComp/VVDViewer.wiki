@@ -28,9 +28,14 @@ From the **Main Tool Bar** you can:
 
 • **Save Project** with the current rendering settings
 
-• Create **New View** of data by opening a new rendering window, allowing side-by-side comparisons. The panels checked below are shown in the image at the top of this screen:
+• Create **New View** of data by opening a new rendering window, allowing side-by-side comparisons 
+
+• **Show/Hide UI panels** so only the panels you are using are showing. The Render View window may become larger if unused panels are closed.
+
+The panels checked below are shown in the image at the top of this screen:
 
 ![Show/Hide UI](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/7d6225b3bb691b32ee6c46a1e418f6ba24493cec/Show_Hide_UI.png)
+
 
 • **Open Mesh** file (.obj, .swc, .ply)
 
