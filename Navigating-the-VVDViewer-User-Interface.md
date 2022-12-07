@@ -400,7 +400,9 @@ The **Record/Export** panel enables you to animate certain aspects of a volume w
 ## Basic Movies
   
 The operations available under the **Basic** tab of the **Record/Export** panel include rotation around the X, Y, or Z axis, time frame progression (from a set of volumes organized as the same tissue over time), and alternation between a set of differing volumes.
-  
+
+![Basic Movie panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RecordExportBasic.png?raw=true)
+
 ### Rotation Movies
 
 If you check the **Rotation** box, you will construct a movie in which the volume in the **Render View** window is rotated around the X, Y, or Z axis. The default is Y.  The number in the “Degrees” text box is the total number of degrees the volume will be rotated during the movie. The number of degrees of rotation from one frame to the next depends on what you type in the **Movie Length** and **FPS** (frames per second) boxes. If the **Rewind** box is checked, the movie will rotate the volume back and forth between the starting and end rotation angle. For example, if the number in the "Degrees" box is 45, the movie will show rotation as follows: 0 → 45 → 0  → -45 → 0 degrees.
@@ -425,6 +427,8 @@ A **Batch Sequence** movie plays a sequence of volumes stored in a single direct
 ## Advanced Key Frame Movies  
 
 The **Advanced** tab of the **Record/Export** panel allows you to create movies in which the render view moves smoothly from one "key frame" to the next. You manipulate the volume (rotation, zoom, visibility, etc) to the desired end state(s) in the **Render View** window, Add a frame in the Record/Export window, and repeat as many times as desired. VVDViewer then linearly or smoothly interpolates between the several key frames during playback. Unfortunately, however, time and batch sequences are not available in combination with key frames.
+
+![Advanced Movie panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RecordExportAdvanced.png?raw=true)
 
 Because this tab explicitly states the number of frames between each key frame, there is no option to select movie length (in seconds). Only a
 FPS is necessary. You can determine the movie time by dividing the total number of frames in the table by the current FPS. For example, if you have 90 frames, and your FPS is 30, the movie will be 3 seconds long.  
