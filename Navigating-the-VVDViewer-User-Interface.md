@@ -395,25 +395,27 @@ There are two methods for clipping plane rotations. To directly adjust clipping 
 **Display Planes**: When this box is checked, the clipping planes are always visible in the **Render View** window. If it is unchecked, the clipping planes of the selected volume channel are only visible when the mouse cursor is hovered over the **Clipping Planes** panel.
   
 # Recording and Exporting Movies 
-The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view.
+The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view and export the movie as a .mov file to use in presentations, etc..
  
-## Basic Movie Operations
+## Basic Movies
   
-The operations available under the **Basic** tab of the **Record/Export** panel include axis-aligned rotations (X, Y, and Z), time frame progression (from a set of volumes organized as the same data over time), and alternation between a set of differing volumes.
+The operations available under the **Basic** tab of the **Record/Export** panel include rotation around the X, Y, or Z axis, time frame progression (from a set of volumes organized as the same tissue over time), and alternation between a set of differing volumes.
   
-**Rotation**: Rotations around the 3 primary axis (X, Y, and Z) are possible. The default is Y. When this option is checked, the render view will rotate the volume a particular number of degrees with every frame during playback. The number in the “Degrees” text box is the total number of degrees the volume will be rotated during entire movie. The number of degrees of rotation from one frame to the next depends on the length of the movie and the number of frames per second.  
+**Rotation** Constructs a movie in which the volume in the **Render View** window is rotated around the X, Y, or Z axis. The default is Y.  The number in the “Degrees” text box is the total number of degrees the volume will be rotated during the movie. The number of degrees of rotation from one frame to the next depends on what you type in the **Movie Length** and **FPS** (frames per second) boxes. If the **Rewind** box is checked, the movie will rotate the volume back and forth between the starting and end rotation angle. For example, if the number in the "Degrees" box is 45, the movie will show rotation as follows: 0 → 45 → 0  → -45 → 0 degrees.
+
 Two options are available for rotation speed control.  
 • Linear. The rotation speed is constant from the beginning to the end of a movie.  
 • Smooth. The rotation accelerates and then decelerates through the movie.
   
-**Time sequence**: A time sequence is only available if you loaded one of a set of volumes in a directory that meet the time sequence convention. If you have a directory of 100 files, each labelled “image_T000.tif” through “image_T099.tif”, for example, you have a valid time sequence when your first volume to load is any 1 of the 100 files. VVDViewer will automatically check “Time Sequence / Batch” for you, set the start, end, and current times (based on the # of the file you loaded), and update the movie time slider to where this file is in the sequence.  
-The movie length is unique to the Basic tab of the **Record/Export** panel. You can choose how long (in real seconds) you want the
-exported movie file to be.  
+**Time Sequence/ Batch**: A time sequence is only available if you loaded a set of volumes in a directory that meet the time sequence convention. If you have a directory of 100 files, each labelled “image_T000.tif” through “image_T099.tif”, for example, you have a valid time sequence if your first volume to load is any 1 of the 100 files. VVDViewer will automatically check “Time Sequence / Batch” for you, set the start, end, and current times (based on the # of the file you loaded), and update the movie time slider to where this file is in the sequence.   
 
-**Batch sequence**: A batch is a set of several volumes in a directory that may or may not be related. The playback works exactly
-the same as with a time sequence, but will only have up to the number of frames that matches the number of files in the directory
-where your first loaded volume was located. For example, if you have “volumeA.tif”, “volumeB.tif”, and “volumeC.tif”, in a
-directory, and you load “volumeA.tif”, this playback will alternate between the three files.
+A batch sequence is a set of several volumes in a directory that may or may not be related. The playback works exactly the same as with a time sequence. The number of frames equals the number of files in the directory where your first loaded volume was located. For example, if you have “volumeA.tif”, “volumeB.tif”, and “volumeC.tif”, in adirectory, and you load “volumeA.tif”, this playback will alternate between the three files.
+
+**Movie Length** is the length (in seconds) the exported movie will be.
+
+**Rewind** When this box is checked, the movie will play forward then backwards
+
+**FPS** (frames per second) determines how long each frame will be shown before advancing to the next frame
 
 ## Advanced Key Frame Movies  
 The **Advanced** tab of the **Record/Export** panel allows much more advanced types of movies. Unfortunately, however, time and batch sequences are not available in combination with key frames. Instead, a user manipulates the volume manually in the render view, sets a frame, and repeats as
