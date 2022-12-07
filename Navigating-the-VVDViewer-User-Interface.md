@@ -401,7 +401,9 @@ The **Record/Export** panel enables you to animate certain aspects of a volume w
   
 The operations available under the **Basic** tab of the **Record/Export** panel include rotation around the X, Y, or Z axis, time frame progression (from a set of volumes organized as the same tissue over time), and alternation between a set of differing volumes.
   
-**Rotation** Constructs a movie in which the volume in the **Render View** window is rotated around the X, Y, or Z axis. The default is Y.  The number in the “Degrees” text box is the total number of degrees the volume will be rotated during the movie. The number of degrees of rotation from one frame to the next depends on what you type in the **Movie Length** and **FPS** (frames per second) boxes. If the **Rewind** box is checked, the movie will rotate the volume back and forth between the starting and end rotation angle. For example, if the number in the "Degrees" box is 45, the movie will show rotation as follows: 0 → 45 → 0  → -45 → 0 degrees.
+### Rotation Movies
+
+If you check the **Rotation** box, you will construct a movie in which the volume in the **Render View** window is rotated around the X, Y, or Z axis. The default is Y.  The number in the “Degrees” text box is the total number of degrees the volume will be rotated during the movie. The number of degrees of rotation from one frame to the next depends on what you type in the **Movie Length** and **FPS** (frames per second) boxes. If the **Rewind** box is checked, the movie will rotate the volume back and forth between the starting and end rotation angle. For example, if the number in the "Degrees" box is 45, the movie will show rotation as follows: 0 → 45 → 0  → -45 → 0 degrees.
 
 Two options are available for rotation speed control.  
 • Linear. The rotation speed is constant from the beginning to the end of a movie.  
