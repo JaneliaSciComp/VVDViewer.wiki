@@ -401,16 +401,21 @@ The **Record/Export** panel enables you to animate certain aspects of a volume w
   
 The operations available under the **Basic** tab of the **Record/Export** panel include rotation around the X, Y, or Z axis, time frame progression (from a set of volumes organized as the same tissue over time), and alternation between a set of differing volumes.
 
-![Basic Movie panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RecordExportBasic.png?raw=true)
+![Export/Record Basic](https://github.com/JaneliaSciComp/VVDViewer/blob/images/MoviePanelBasic.png?raw=true)
 
 ### Rotation Movies
 
-If you check the **Rotation** box, you will construct a movie in which the volume in the **Render View** window is rotated around the X, Y, or Z axis. The default is Y.  The number in the “Degrees” text box is the total number of degrees the volume will be rotated during the movie. The number of degrees of rotation from one frame to the next depends on what you type in the **Movie Length** and **FPS** (frames per second) boxes. If the **Rewind** box is checked, the movie will rotate the volume back and forth between the starting and end rotation angle. For example, if the number in the "Degrees" box is 45, the movie will show rotation as follows: 0 → 45 → 0  → -45 → 0 degrees.
+If you check the **Rotation** box, you will construct a movie in which the volume in the **Render View** window is rotated around the X, Y, or Z axis. The default is Y.  The number in the “Degrees” text box is the total number of degrees the volume will be rotated during the movie. The number of degrees of rotation from one frame to the next depends on what you type in the **Movie Length** and **FPS** (frames per second) boxes. 
 
 Two options are available for rotation speed control.  
 • Linear. The rotation speed is constant from the beginning to the end of a movie.  
 • Smooth. The rotation accelerates and then decelerates through the movie.
 
+If the **Rewind** box is checked, the movie will rotate the volume back and forth between the starting and end rotation angle. For example, if the number in the "Degrees" box is 45, the movie will show rotation as follows: 0 → 45 → 0  → -45 → 0 degrees.
+
+To view your movie, simply click the green triangular play button at the bottom of the panel. If the "**repeat**" box is checked, the movie will keep playing until you press the stop button 
+
+Click the disk image with **Save...** to export your movie.
   
 ### Time Sequence and Batch Movies
 
@@ -428,7 +433,7 @@ A **Batch Sequence** movie plays a sequence of volumes stored in a single direct
 
 The **Advanced** tab of the **Record/Export** panel allows you to create movies in which the render view moves smoothly from one "key frame" to the next. You manipulate the volume (rotation, zoom, visibility, etc) to the desired end state(s) in the **Render View** window, Add a frame in the Record/Export window, and repeat as many times as desired. VVDViewer then linearly or smoothly interpolates between the several key frames during playback. Unfortunately, however, time and batch sequences are not available in combination with key frames.
 
-![Advanced Movie panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RecordExportAdvanced.png?raw=true)
+![Advanced Movie panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/MoviePanelAdvanced.png?raw=true)
 
 
 You can create key frames for the following aspects of a volume:  
