@@ -429,36 +429,43 @@ A **Batch Sequence** movie plays a sequence of volumes stored in a single direct
 
 **FPS** (frames per second) determines how long each frame will be shown before advancing to the next frame
 
+To view your movie, simply click the green triangular play button at the bottom of the panel. If the "**repeat**" box is checked, the movie will keep playing until you press the stop button 
+
+Click the disk image with **Save...** to export your movie.
+
 ## Advanced Key Frame Movies  
 
-The **Advanced** tab of the **Record/Export** panel allows you to create movies in which the render view moves smoothly from one "key frame" to the next. You manipulate the volume (rotation, zoom, visibility, etc) to the desired end state(s) in the **Render View** window, Add a frame in the Record/Export window, and repeat as many times as desired. VVDViewer then linearly or smoothly interpolates between the several key frames during playback. Unfortunately, however, time and batch sequences are not available in combination with key frames.
+The **Advanced** tab of the **Record/Export** panel allows you to create movies in which the rendered 3D image transitions smoothly through a series of "key frames" that you define. 
+
+To create a Key Frame movie, first change how the volume appears in the **Render View** panel by adjusting one of the following: 
+
+• X, Y, and/or Z Rotation  
+• Translation (position in **Render View** window)
+• Scale (zoom)  
+• Cropping (using the [Clipping Planes](#Clipping-Planes) panel)  
+• Visibility (showing or hiding channels via **Workspace** panel) 
+• Channel intermixing mode [Layered, Depth, or Composite](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel) 
+
+Then, add the frame to the **Key Frames** table in **Advanced** tab of the **Record/Export** panel by clicking the **Add** button below the table.
+
+Repeat as many times as desired. Then when you press the green triangular **Play** button, VVDViewer  interpolate frames between the key frames during playback. Unfortunately, time and batch sequences are not available in combination with key frames.
 
 ![Advanced Movie panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/MoviePanelAdvanced.png?raw=true)
 
-
-You can create key frames for the following aspects of a volume:  
-• Rotation transformations  
-• Translation transformations  
-• Scale transformations (zoom)  
-• Cropping (from the Crop panel on the right of the program)  
-• Enabling and disabling visibility via the “on/off” property in the Workspace panel  
-• Channel intermixing modes (Layered, Depth, and Composite)  
-
-The columns for the Key Frames table are: 
+The following information is included in the Key Frames table : 
 **ID**: This is the ID number of the key frame. If you choose to, you may reorder key frames by dragging and dropping them anywhere in the list. The ID is generated starting at 1 and increases during the runtime of VVDViewer. The ID is usually the only way to decipher between the various key frames created, unless you add a “Description” (see below).  
 **Frame**: This indicates at which movie frame this particular key is active. You may reset the currently viewed key by double clicking on that key.  
-**Inbetween**s: This column indicates how many frames will be inserted between this key and the previous key. The first key in the list is always zero.  
+**Inbetweens**: This column indicates how many frames will be inserted between this key and the previous key. The first key in the list is always zero.  
 **Interpolation**: This can be either “Linear”, which means between the keys, frames are exactly 1/#inbetweens steps from one key to the next, or “Smooth”, which means the frames slowly ramp up to the transition, and slowly ramp down to the end of the key frame in an “S-curve” fashion. This can be changed by clicking on the “Linear” or “Smooth”, which opens a drop-down menu.  
 **Description**: You can click and add your own description for each frame to help you determine which key it is.  
 
 Options below the table include:  
-Default. This has a text box and a drop down menu. The text box is the number of default frames to add to each key frame when one is created. This can always be changed per key by selecting the current number on the table. The drop down is again, either “Linear” or “Smooth”. You can select the default, but may also choose what each key uses individually by clicking on the table.  
-Add. Add a new key frame to the list, saving the current rendering transformations, croppings, and channel visibilities.  
-Delete. Delete the selected key frame.  
-Delete All. Delete all of the key frames in the list.  
+**Default**: This sets the default values that will be chosen for **Inbetweens** and **Interpolation** when new keys are added.
+**Add**: Adds a new key frame to the list with the current rendering transformations, cropping, and channel visibility as seen in the **Render View** panel.  
+**Delete**: Deletes the selected key frame.  
+**Del. All**: Deletes all of the key frames in the list.  
 
-**FPS** (frames per second) determines how long each frame will be shown before advancing to the next frame. Note that because you enter the number of frames between each key frame, there is no option to select movie length. Only a
-FPS is necessary. You can determine the movie time by dividing the total number of frames in the table by the current FPS. For example, if you have 90 frames, and your FPS is 30, the movie will be 3 seconds long.  
+**FPS** (frames per second) determines how long each frame will be shown before advancing to the next frame. Note that because you enter the number of frames between each key frame, there is no option to select movie length. Only a FPS is necessary. You can determine the movie time by dividing the total number of frames in the table by the current FPS. For example, if you have 90 frames, and your FPS is 30, the movie will be 3 seconds long.  
 
 ## Automatic Key Generation  
 The **Auto Key** tab allows you to select an automatic key generation scheme from a list, and then generate key frame animations. You first choose an auto key type, then click “Generate”. Or, you can double-click an option. This brings you to the “Advanced” panel, which contains automatically generated keys. You can then interact with the automatically generated keys using the same controls provided in the “Advanced” panel. Currently, we provide three options for automatic key generation. 
