@@ -475,10 +475,9 @@ These three options are:
 **Channel Combination nC3**. Similar to nC2, it sets a key for each triple-channel combination. You can use this setting to visualize all colocalization cases of three channels.  
 
 ## Frame Cropping
-Often, the important data do not cover the whole render view. Recording the whole frame, including a lot of empty space, can be wasteful and make a movie larger than necessary. The **Cropping** tab allows you to crop what is captured in the rendering frame to a smaller area.  
+Often, the important data do not cover the entire render view panel. Recording the whole frame, including a lot of empty space, will make a movie file larger than necessary. The **Cropping** tab allows you to crop what is captured in the rendering frame to a smaller area.  
 
-When "Enable cropping" is selected, you will see a yellow rectangle in the render frame indicating the pixels that will be used in the movie file. The yellow rectangle is set automatically, based on the area that is covered by data. 
+When "Enable cropping" is selected, a yellow rectangle appears in the **Render View** panel indicating the pixels that will be used in the movie file. The yellow rectangle is set automatically, based on the area that is covered by data. 
 
-The “Center X” and “Y” fields allow you to modify where the center of the movie will be in pixel coordinates. In addition, you can modify the “Size Width” and “Height”. The yellow box will not be in the output, but will remain visible if “Enable Cropping” is selected. 
-The “Reset” button recalculates the cropping region, if you have rotated, zoomed, or panned the view. The cropping square does not resize with the program interface window as you resize it on your computer, but you can
-click “Reset” to get the snug cropping region back in the render view. 
+The “Center X” and “Y” fields allow you to modify where the center of the movie will be in pixel coordinates. In addition, you can modify the “Width” and “Height”. The yellow box will not be in the output, but will remain visible if “Enable Cropping” is selected. 
+The “Reset” button allows you to recalculate the cropping region if you have rotated, zoomed, or panned the view. The cropping square does not resize with the program interface window as you resize it on your computer, but you can click “Reset” to get the snug cropping region back in the render view. 
