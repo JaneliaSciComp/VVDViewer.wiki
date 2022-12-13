@@ -1,4 +1,4 @@
-[Home](https://github.com/JaneliaSciComp/VVDViewer/wiki)
+## [Home](https://github.com/JaneliaSciComp/VVDViewer/wiki)
 
 ## [Navigating the VVD Viewer User Interface](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface)
 #### [Main Tool Bar](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#main-tool-bar)
@@ -9,6 +9,5 @@
 #### [Zooming](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#zooming-in-and-out), [Rotating](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#rotating-3d-images), and [Repositioning](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#repositioning-image-in-render-view-panel)  Rendered Image
 #### [Sectioning Images with Clipping Planes](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#clipping-planes)
 #### [Making Movies](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#recording-and-exporting-movies)
-
 
 ## [Analysis Tools](https://github.com/JaneliaSciComp/VVDViewer/wiki/Analysis)
