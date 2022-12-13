@@ -11,3 +11,4 @@
 #### [Making Movies](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#recording-and-exporting-movies)
 
 ## [Analysis Tools](https://github.com/JaneliaSciComp/VVDViewer/wiki/Analysis)
+[Segmenting 3D Objects](https://github.com/JaneliaSciComp/VVDViewer/wiki/Analysis#segmenting-3d-objects)
