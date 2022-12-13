@@ -8,6 +8,6 @@ This wiki explains the features of VVDViewer and provides tips for getting the m
 
 * [**Getting Started**](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface)
 
-* Analysis Tools
+* [**Analysis Tools**](https://github.com/JaneliaSciComp/VVDViewer/wiki/Analysis#analysis-tools)
 
 
