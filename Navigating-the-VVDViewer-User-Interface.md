@@ -181,11 +181,11 @@ and open **Analyze**,  **Information**, **Components & Tracking**, **Noise Reduc
 
 ## Adjusting 2D Image Brightness and Contrast
 
-2D brightness and contrast adjustments are made in the **Output Adjustment** panel and are applied on top of a 3D rendered image. The parameters are set independently for each color (RGB). 
+2D brightness and contrast adjustments are made in the **Output Adjustment** panel. Making adjustments in this panel allows you to amplify dim signals with minimal amplification of background noise. 
 
-If the **Link** checkbox is selected, each parameter is set to the same value on all channels within a group.
+The parameters can be set independently for each color (RGB). If the **Link** checkbox is selected, each parameter is set to the same value for all colors/ 
 
-The 2D parameter values are shared within a group of images. If you want to use different 2D parameters, create a new group in **Workspace** panel by dragging and dropping the channel outside the group. 
+The 2D parameter values for each color are shared within all items/channels in a group. Therefore, if two channels use the same color (e.g., purple and green both use blue), the same parameters will be used for that color for both channels (e.g., blue gamma settings will be the same for purple and green channels) If you want to use different 2D parameters for the two channel, create a new group in **Workspace** panel by dragging and dropping the channel outside the group. 
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
