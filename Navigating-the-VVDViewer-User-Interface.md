@@ -6,7 +6,7 @@
 1.  [**Main Tool Bar**](#Main-Tool-Bar): Lets you open files, projects, meshes, analysis window, etc.
 2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. You can use the tools in the toolbar to [select 3D objects](#Workspace-Toolbar-Tools) by mousing over the image in Render View window. And [right-clicking](#Workspace-Pop-Up-Menus) on a channel in the works space panel reveals a menu with more options.
 3.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
-4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#Adjusting-Image-Brightness-and-Contrast) for each channel.
+4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
 5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
 6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
@@ -185,21 +185,19 @@ and open **Analyze**,  **Information**, **Components & Tracking**, **Noise Reduc
 
 The parameters can be set independently for each color (RGB). If the **Link** checkbox is selected, each parameter is set to the same value for all colors/ 
 
-The 2D parameter values for each color are shared within all items/channels in a group. Therefore, if two channels use the same color (e.g., purple and green both use blue), the same parameters will be used for that color for both channels (e.g., blue gamma settings will be the same for purple and green channels) If you want to use different 2D parameters for the two channel, create a new group in **Workspace** panel by dragging and dropping the channel outside the group. 
+The 2D parameter values for each color are shared within all channels in a group. Therefore, if channels use composite colors (e.g., purple channel has blue and red components), the same parameters will be used for that color in multiple channels (e.g., red gamma settings will be the same for purple and orange channels). If you want to use different 2D parameters for the two channels, create a new group in the **Workspace** panel by dragging and dropping one channel outside the group. Then, in this example, the red settings for the purple channel can be set differently than red settings for orange channel.
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
-Select **Easy Mode** to adjust brightness and contrast at once.
-
-If you need more flexibility, deselect Easy Mode. This allows you to adjust gamma, luminosity, and equalization.
+Select **Easy Mode** to adjust brightness and contrast at once. If you need more flexibility, deselect Easy Mode. This allows you to adjust gamma, luminosity, and equalization.
 
 <img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
 
-**Gamma(Gam):** used to increase the visibility of dimmer signals
+**Gamma(Gam):** uses a Gamma curve to adjust color intensity (brightness). This allows you to increase the visibility of dimmer signals without oversaturating brighter signals.
 
-**Luminosity (Lum):** adjusts the brightness of all signals
+**Luminosity (Lum):** uses a multiplier to adjust color intensity, thus increasing the brightness of all signals.
 
-**Equalization (Eql):** makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
+**Equalization (Eql):** also makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
 
 ## Adjusting 3D Channel Properties
 
@@ -218,11 +216,11 @@ set value the highest intensity.
 
 **Luminance**: adjusts the brightness of all signals
 
-**Alpha**: adjusts transparency. This needs to be unchecked during 2D slice rendering. 
+**Alpha**: adjusts transparency. This is useful for reducing background fluorescence. It needs to be unchecked during 2D slice rendering. 
 
-**Shading**: enhances 3D appearance by adding shading effect
+**Shading**: enhances 3D appearance by adding a shading effect
 
-**Color** allows you to change the color of the channel. There are three options: 
+**Color** allows you to change the color of the channel. There are three ways to do this: 
 • Enter values (0-255) for R, G, B (e.g., "255, 0, 0" for red)
 • Select all three numbers and replace with "w" for white, "p" for purple, "r" for red, "g" for green, or "b" for blue
 • Double-click on the color bar to open the color picker window
