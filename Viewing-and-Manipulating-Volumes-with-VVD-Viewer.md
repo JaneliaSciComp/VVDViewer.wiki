@@ -21,7 +21,7 @@ By default, VVD Viewer displays the following panels and toolbars:
 => You can open and close panels using the drop-down list that appears when you press the **Show/Hide UI panels** button on the Main Tool Bar.
 
 
-## Main Tools
+# Main Toolbar
 
 ![Main tool bar](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/a10a5d5ce5d9fb60fb11df0f9892b6f49c6af788/MainToolBar_alone.png)
 
