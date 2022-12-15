@@ -1,7 +1,7 @@
 ## [Home](https://github.com/JaneliaSciComp/VVDViewer/wiki)
 
 ## [Parts of the VVD Viewer User Interface](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface)
-#### [ - Main Tool Bar](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#main-tool-bar)
+#### [Opening Image Files](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#main-tool-bar)
 #### [ - Workspace Panel Elements](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#selecting-which-data-are-displayed-in-the-render-view-window)
 #### [ - Output Adjustment:Brightness & Contrast](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#adjusting-2d-image-brightness-and-contrast)
 #### [ - Channel Properties Panel](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface#parameters-on-left-side-of-properties-panel)
