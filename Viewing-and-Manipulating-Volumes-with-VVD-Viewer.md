@@ -7,7 +7,7 @@ By default, VVD Viewer displays the following panels and toolbars:
 
 
 1.  [**Main Tool Bar**](#Main-Tool-Bar): Lets you open files, projects, meshes, analysis window, etc.
-2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. You can use the tools in the toolbar to [select 3D objects](#Workspace-Toolbar-Tools) by mousing over the image in Render View window. And [right-clicking](#Workspace-Pop-Up-Menus) on a channel in the works space panel reveals a menu with more options.
+2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
 3.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
 4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
 5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
