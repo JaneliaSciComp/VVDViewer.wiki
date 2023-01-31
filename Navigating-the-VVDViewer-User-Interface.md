@@ -153,72 +153,31 @@ in **Properties** panel
 
 
 
-# Render View parameters
+# Render View Options
+
+The commands at the top of the Render View window allow you to:
+
+![RenderViewTop](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_alone.png?raw=true)
+
+Choose how channels are combined in rendered image (**Layered**, **Depth**, or **Composite**)
+
+**Capture** the current Render View image as a .tif file
+
+Change the **Background** color
+
+Mark the **Center** of rotation of the image. Uncheck the box if you don't want the marker to appear on a captured image or movie.
+
+Add **Info** regarding FPS, time, etc. to rendered image.
+
+Add a **Legend** to the rendered image
+
+Turn interpolation (****Intrp****) on/off. With the box checked, trilinear interpolation is used to smooth the image; with it unchecked, you actual voxel values are used.
+
+Image quality can be altered using the Quality drop-down list in the Render View Settings panel.
+
+To smooth the image, check the Intrp box in the Render View Settings panel. 
 
 
-# Properties Panel Parameters
-
-## Parameters on Left Side of Properties panel:
-
-![Left side of Properties window](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelLeft.png?raw=true)
-
-**Gamma**: Brightens dimmer signals without saturating already bright signals
-
-**Saturation Point**: Sets all intensity values greater than the
-set value the highest intensity.
-
-**Luminance**: adjusts the brightness of all signals
-
-**Alpha**: adjusts transparency. This is useful for reducing background fluorescence. It needs to be unchecked during 2D slice rendering. 
-
-**Shading**: enhances 3D appearance by adding a shading effect
-
-**Color** allows you to change the color of the channel. There are three ways to do this: 
-• Enter values (0-255) for R, G, B (e.g., "255, 0, 0" for red)
-• Select all three numbers and replace with "w" for white, "p" for purple, "r" for red, "g" for green, or "b" for blue
-• Double-click on the color bar to open the color picker window
-
-**X**, **Y**, and **Z** text boxes: These numbers indicate the voxel size in microns. These numbers are used to determine the scale bar length.
-
-**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Scale bar options continue on the right side of the Properties panel (see image below). Select the number of decimal places using the **"Digit"** drop-down list. If you check **"Fix Length"**, the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
-
-## Parameters on Right Side of Properties panel:
-
-![Right side of Properties panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelRight.png?raw=true)
-
-**Extract Boundary**: This function is good for adjusting the brightness of  background tissue so it doesn't obscure internal signals (e.g., labeled cells)  
-
-**Threshold**: Left slider clips signals below the set value, e.g. to  hide background fluorescence. Right slider clips signals above the set value.
-
-**Shadow / Light**: When the box is checked, this slider enhances the 3D effect
-
-**Sample Rate**: Too high will lead to slower rendering speed, too low generates moire pattern. 0.27 is usually a good balance.
-
-**Colormap**: When the box is checked signal intensity is indicated with color heat map. Sliders allow you to adjust the color range.
-
-**Mask**: If you have selected an object with the [paintbrush tool](#Workspace-Toolbar-Tools). you can hide the unselected portion of the image by checking **"Hide Outside"** checkbox or hide the selected portion by checking the **"Hide Inside"** checkbox.
-
-**Group**: Check boxes to synchronize parameters across all channels in a Group defined in the Workspace Panel. **"Sync"** synchronizes parameters in the Properties panel; **"Sync Spacings"** synchronizes voxel size; **"Depth"** shows Depth mode rendering within a group. This function is good to combine with [Layered mode rendering](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel). Set background channel as lower layer, then multi-channels signals are upper layer in different group with this Depth rendering.
-
-## Checkboxes on the far right of the Properties Panel:
-
-**:Inv:** Inverts rendering of signals intensity
-
-**:Index:** Shows a multi-color image that is based on different signal intensity
-
-**MIP:** Shows maximum intensity projection
-
-**Smoothing:** Applies a saddle smoothing filter. This filter is good for deleting voxel lattice pattern from the 0 degree rendering 
-
-
-# Render View parameters
-
-
-![Left side of Render View toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
-
-* **Layered:** Channels are rendered individually and layered on top of each other. Determine the layering order by dragging and dropping channels in the **Workspace** panel. All portions of the top channel will be visible, even if they are deeper in the stack than portions of lower channels.
-* **Depth:** All channels are rendered at once according to depth in the stack, so more superficial objects obscure deeper objects. Depth relationships are preserved.
-* **Composite:** Channels are rendered individually and then blended, so deeper features can be seen.
 
 **Depth Int Slider** lets you make deeper signals darker. Checkbox above the slider turns depth attenuation on and off. 
 ![Example of Depth Attenuation](https://github.com/JaneliaSciComp/VVDViewer/blob/images/DepthAttenuationExample.jpg?raw=true)
@@ -250,9 +209,6 @@ To rotate the image in 45-degree increments, select the "45 increments" checkbox
 
 To return to the original position, click "Reset to 0" to the left of the rotation sliders.
 
-To see the center of rotation on the rendered image, click the "Center" checkbox at the top of the Render View panel. This is helpful when creating movies, but it should be unchecked if you don't want it to appear on a captured image or movie.
-
-![Center checkbox indicated on Render View panel](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/c643ccd99805f0042463f7b894567dea2b9963d0/RotationCenterCheckbox.png)
 
 
 
@@ -339,6 +295,63 @@ There are two methods for clipping plane rotations. To directly adjust clipping 
 **Fix**: When this box is checked, the clipping planes remain in the same place in the **Render View** panel. Then you can see different cross sections of the rendered volume by rotating or translating the object in the **Render View** panel.  
 **Display Planes**: When this box is checked, the clipping planes are always visible in the **Render View** window. If it is unchecked, the clipping planes of the selected volume channel are only visible when the mouse cursor is hovered over the **Clipping Planes** panel.
   
+
+# Properties Panel Parameters
+
+## Parameters on Left Side of Properties panel:
+
+![Left side of Properties window](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelLeft.png?raw=true)
+
+**Gamma**: Brightens dimmer signals without saturating already bright signals
+
+**Saturation Point**: Sets all intensity values greater than the
+set value the highest intensity.
+
+**Luminance**: adjusts the brightness of all signals
+
+**Alpha**: adjusts transparency. This is useful for reducing background fluorescence. It needs to be unchecked during 2D slice rendering. 
+
+**Shading**: enhances 3D appearance by adding a shading effect
+
+**Color** allows you to change the color of the channel. There are three ways to do this: 
+• Enter values (0-255) for R, G, B (e.g., "255, 0, 0" for red)
+• Select all three numbers and replace with "w" for white, "p" for purple, "r" for red, "g" for green, or "b" for blue
+• Double-click on the color bar to open the color picker window
+
+**X**, **Y**, and **Z** text boxes: These numbers indicate the voxel size in microns. These numbers are used to determine the scale bar length.
+
+**SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Scale bar options continue on the right side of the Properties panel (see image below). Select the number of decimal places using the **"Digit"** drop-down list. If you check **"Fix Length"**, the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
+
+## Parameters on Right Side of Properties panel:
+
+![Right side of Properties panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelRight.png?raw=true)
+
+**Extract Boundary**: This function is good for adjusting the brightness of  background tissue so it doesn't obscure internal signals (e.g., labeled cells)  
+
+**Threshold**: Left slider clips signals below the set value, e.g. to  hide background fluorescence. Right slider clips signals above the set value.
+
+**Shadow / Light**: When the box is checked, this slider enhances the 3D effect
+
+**Sample Rate**: Too high will lead to slower rendering speed, too low generates moire pattern. 0.27 is usually a good balance.
+
+**Colormap**: When the box is checked signal intensity is indicated with color heat map. Sliders allow you to adjust the color range.
+
+**Mask**: If you have selected an object with the [paintbrush tool](#Workspace-Toolbar-Tools). you can hide the unselected portion of the image by checking **"Hide Outside"** checkbox or hide the selected portion by checking the **"Hide Inside"** checkbox.
+
+**Group**: Check boxes to synchronize parameters across all channels in a Group defined in the Workspace Panel. **"Sync"** synchronizes parameters in the Properties panel; **"Sync Spacings"** synchronizes voxel size; **"Depth"** shows Depth mode rendering within a group. This function is good to combine with [Layered mode rendering](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel). Set background channel as lower layer, then multi-channels signals are upper layer in different group with this Depth rendering.
+
+## Checkboxes on the far right of the Properties Panel:
+
+**:Inv:** Inverts rendering of signals intensity
+
+**:Index:** Shows a multi-color image that is based on different signal intensity
+
+**MIP:** Shows maximum intensity projection
+
+**Smoothing:** Applies a saddle smoothing filter. This filter is good for deleting voxel lattice pattern from the 0 degree rendering 
+
+
+
 # Recording and Exporting Movies 
 The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view and export the movie as a .mov file to use in presentations, etc..
  
