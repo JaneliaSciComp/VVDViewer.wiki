@@ -2,13 +2,13 @@ By default, VVD Viewer displays the following panels and toolbars:
 
 ![Labeled GUI](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas_fewer.png?raw=true)
 
-1.  [**Main Tool Bar**](#Main-Tool-Bar): Lets you open files, projects, meshes, analysis window, etc.
-2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Panel-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
-3.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
-4. **Render View Panel**: The rendered 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using sliders or the mouse and command key. You can choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [make deeper signals darker](#Making-Deeper-Signals-Darker) using the **Depth Attenuation Slider**, [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
-5. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
-6.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-3D-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
-7.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
+1.  The [**Main Tool Bar**](#Main-Tool-Bar)lets you open files, projects, meshes, analysis window, etc.
+2.  The **Workspace Panel** lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Panel-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
+3.  The [**Output Adjustment Panel**](#Output-Adjustment-Parameters) lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
+4. The **Render View Panel** displays the rendered 3D image. [Controls in this panel](#Render-View-Controls) let you [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image, choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), add a legend, [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
+5. The [**Clipping Planes Panel**](#Clipping-Planes-Panel)lets you view selected portions of the volume. This can be used, for example, to view individual slices of a stack.
+6. The [**Properties**](#Properties-PanelParameters) panel allows you to [Adjust Properties](#Adjusting-3D-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
+7.  The [**Record/Export Panel**](#Controls-in-the-Record/Export-Panel) lets you [make movies](#Recording-and-Exporting-movies).
 
 => You can open and close panels using the drop-down list that appears when you press the **Show/Hide UI panels** button on the Main Tool Bar.
 
@@ -153,7 +153,7 @@ in **Properties** panel
 
 
 
-# Render View Options
+# Render View Controls
 
 The commands at the top of the Render View window allow you to:
 
@@ -255,7 +255,7 @@ To save the current Render View image as a .tif file, click "Capture" on the Ren
 
 ![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
-# Clipping Planes
+# Clipping Planes Panel
 
 Clipping planes allow you to visualize small sections of your rendered volume at a time. For example, it lets you see individual slices of a z-stack. Clipping panes can be useful when volume property settings are inadequate to reveal occluded structures in thick stacks. For each volume channel, a group of six clipping planes can be adjusted independently. 
 
@@ -352,7 +352,7 @@ set value the highest intensity.
 
 
 
-# Recording and Exporting Movies 
+# Controls in the Record/Export Panel 
 The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view and export the movie as a .mov file to use in presentations, etc..
  
 ## Basic Movies
