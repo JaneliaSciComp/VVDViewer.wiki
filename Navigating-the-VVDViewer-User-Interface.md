@@ -48,47 +48,7 @@ The panels checked below are shown in the image at the top of this screen:
 • Open **Settings** window.
 
 
-
-
-
-
-# Opening Files
-
-VVDViewer supports 3D and 4D datasets. You can load image slices (tif), image stacks (tif stack, nrrd, h5j, czi, lsm, oib, oif), meshes (obj, swc, ply) and chunked resolution pyramids (vvd, n5).
-
-To load data into VVD, do one of the following:
-
-Drag and drop files into the **Workspace** panel in the upper left corner of the window. 
-
-![](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/baa2331d3339d46f4dcaf5b89d9be9b28fbdb595/Workspace%20panel.jpg)
-
-Click "Open Volume". "Open Project", or "Open Mesh" on the **Main Tool Bar**. 
-
-Or select "Open Volume", "Open Project", or "Open Mesh" from the dropdown **File** menu.
-
-## Additional Options for Opening Sequential Images
-If you are opening an image z-stack, make sure all files are in a single folder and the filenames end with sequential numbers, e.g. Image01.tif, Image02.tif, etc. After choosing "Open Volume" from the **Main Tool Bar** or **File** menu, select the first image and the stack, click the **Options** button, select "Read a sequence as Z slices", and then click **Open**.
-
-![Open Options Dialog box](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Open_options.png?raw=true)
-
-If you are opening a time series, follow the steps above,  and select "Read a sequence as time series"
-
-You can also choose to compress data or remove blank images using the Additional Options dialog box.
-
-
-# Changing How Data Are Displayed
-
-## Selecting which data are displayed in the **Render View** window
-You can hide or reveal different channels or groups by double-clicking on the lightbulb next to the item in the **Workspace** panel or by clicking the eye icon in the **Workspace Toolbar.** When lightbulb is black, channel/group is hidden. In the example below, only the red and blue channels of Group 1 are displayed in the **Render View**.
-
-
-![WorkspacePanel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace%20window.png?raw=true)
-
-**Note:** You can reorder the channels by dragging and dropping to the desired position. This will affect how the image will be rendered in Layered mode.
-
-Remove a channel from a group by selecting it in the Workspace panel and dragging it to a different group or to the bottom of the panel. This allows you to apply different viewing parameters to different groups of channels. See [Choosing How Channels Are Combined in the Render View Panel](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel)
-
-### Workspace Toolbar Tools
+# Workspace Toolbar Tools
 
 The toolbar at the top of the **Workspace** panel partially duplicates tools found in the **Paint Brush** tab of the **Analyze** window (opened from the Main Tool Bar). This allows quick selection (segmentation) of objects of interest in the 3D image.
 
@@ -118,7 +78,7 @@ in **Properties** panel
 **Saw**: Moves the selected object to a new channel
 
 
-### Workspace Pop-Up Menus
+# Workspace Pop-Up Menus
 
 Right click on any group or channel to reveal a pop-up menu:
 
