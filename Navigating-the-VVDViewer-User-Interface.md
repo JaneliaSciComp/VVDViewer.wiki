@@ -141,19 +141,13 @@ In addition you can:
 and open **Analyze**,  **Information**, **Components & Tracking**, **Noise Reduction**, **Counting and Volume**, **Colocalization Analysis**, and **Convert** windows
 
 
-## Adjusting 2D Image Brightness and Contrast
-
-2D brightness and contrast adjustments are made in the **Output Adjustment** panel. Making adjustments in this panel allows you to amplify dim signals with minimal amplification of background noise. 
-
-The parameters can be set independently for each color (RGB). If the **Link** checkbox is selected, each parameter is set to the same value for all colors/ 
-
-The 2D parameter values for each color are shared within all channels in a group. Therefore, if channels use composite colors (e.g., purple channel has blue and red components), the same parameters will be used for that color in multiple channels (e.g., red gamma settings will be the same for purple and orange channels). If you want to use different 2D parameters for the two channels, create a new group in the **Workspace** panel by dragging and dropping one channel outside the group. Then, in this example, the red settings for the purple channel can be set differently than red settings for orange channel.
+# Output Adjustment Parameters
 
 ![small GUI 2](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Slide2_small_GUI.jpeg)
 
-Select **Easy Mode** to adjust brightness and contrast at once. If you need more flexibility, deselect Easy Mode. This allows you to adjust gamma, luminosity, and equalization.
+**Easy Mode** lets you adjust brightness and contrast at once
 
-<img src="https://github.com/JaneliaSciComp/VVDViewer/blob/images/VVD%20manual_2.jpg" height=485 width=343 alt="" align="top">
+**Link** checkbox indicates that each parameter is set to the same value for multiple colors (RBG) 
 
 **Gamma(Gam):** uses a Gamma curve to adjust color intensity (brightness). This allows you to increase the visibility of dimmer signals without oversaturating brighter signals.
 
@@ -161,13 +155,9 @@ Select **Easy Mode** to adjust brightness and contrast at once. If you need more
 
 **Equalization (Eql):** also makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
 
-## Adjusting 3D Channel Properties
+# Properties Panel Parameters
 
-After selecting a channel in the **Workspace** panel, you can adjust brightness, contrast, threshold, color, and other channel properties in the Properties panel. If no information appears for the selected channel, make sure the channel isn't hidden (that is, that the lightbulb is not blacked out).
-
-### Parameters on Left Side of Properties panel:
-
-**Note:** Adjusting these properties will affect 3D segmentation results.
+## Parameters on Left Side of Properties panel:
 
 ![Left side of Properties window](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelLeft.png?raw=true)
 
@@ -191,7 +181,7 @@ set value the highest intensity.
 
 **SclBar**: Check this box to add a scale bar to the image. Indicate the desired length in the text box to the right. Check "Text" to have the length of the scale indicated on the image. Type the number of units long you want the scale bar to be in the text box, then select units from the unit drop-down list. Scale bar options continue on the right side of the Properties panel (see image below). Select the number of decimal places using the **"Digit"** drop-down list. If you check **"Fix Length"**, the length of the bar in the Render View window will remain the same as you zoom in and out, so the number of units it represents will change. With the box unchecked, the number of units represented will remain the same as you zoom, so the length of the bar on the screen will change.
 
-### Parameters on Right Side of Properties panel:
+## Parameters on Right Side of Properties panel:
 
 ![Right side of Properties panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/PropertiesPanelRight.png?raw=true)
 
@@ -209,7 +199,7 @@ set value the highest intensity.
 
 **Group**: Check boxes to synchronize parameters across all channels in a Group defined in the Workspace Panel. **"Sync"** synchronizes parameters in the Properties panel; **"Sync Spacings"** synchronizes voxel size; **"Depth"** shows Depth mode rendering within a group. This function is good to combine with [Layered mode rendering](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel). Set background channel as lower layer, then multi-channels signals are upper layer in different group with this Depth rendering.
 
-### Checkboxes on the far right of the Properties Panel:
+## Checkboxes on the far right of the Properties Panel:
 
 **:Inv:** Inverts rendering of signals intensity
 
@@ -220,10 +210,8 @@ set value the highest intensity.
 **Smoothing:** Applies a saddle smoothing filter. This filter is good for deleting voxel lattice pattern from the 0 degree rendering 
 
 
+# Render View parameters
 
-## Choosing How Channels Are Combined in the Render View Panel
-
-Use the radio buttons at the top of the **Render View** panel to determine how channels are displayed. You can choose different modes for different groups of channels. For example, a group of 2 channels can be rendered in Composite mode, then layered on top of a second group.
 
 ![Left side of Render View toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLeft_left.png?raw=true)
 
@@ -231,14 +219,10 @@ Use the radio buttons at the top of the **Render View** panel to determine how c
 * **Depth:** All channels are rendered at once according to depth in the stack, so more superficial objects obscure deeper objects. Depth relationships are preserved.
 * **Composite:** Channels are rendered individually and then blended, so deeper features can be seen.
 
-## Making Deeper Signals Darker
-
-The Depth Attenuation Slider to the left of the Render View window lets you make deeper signals darker. Click the checkbox above the slider to turn depth attenuation on and off. Use the slider to adjust the amount of depth attenuation.
-
+**Depth Int Slider** lets you make deeper signals darker. Checkbox above the slider turns depth attenuation on and off. 
 ![Example of Depth Attenuation](https://github.com/JaneliaSciComp/VVDViewer/blob/images/DepthAttenuationExample.jpg?raw=true)
 
-## Zooming In and Out
-
+### Zoom tools
 You can zoom in or out on the image in the Render View panel by: 
 * Using the slider on the right side of the Render View panel
 * Clicking and Dragging on the Render View panel using the right mouse button 
