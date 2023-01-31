@@ -1,19 +1,14 @@
 By default, VVD Viewer displays the following panels and toolbars:
 
-![](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas.png?raw=true)
-
+![Labeled GUI](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas_fewer.png?raw=true)
 
 1.  [**Main Tool Bar**](#Main-Tool-Bar): Lets you open files, projects, meshes, analysis window, etc.
-2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
-3.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
-4.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
-5.  **Depth Attenuation Slider**: Lets you [make deeper signals darker](#Making-Deeper-Signals-Darker).
-6.  **Render View Settings**: Lets you choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
-7.  **Render View Window**: The 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using the mouse and command key.
-8.  **Rotation Slider**: Lets you [rotate](#Rotating-3D-images) the image in the Render View window.
-9.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-3D-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
-10. **Zoom Slider**: Lets you [zoom](#Zooming-In-and-Out) in on the image in the Render View window.
-11. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
+2.  **Workspace Panel**: Lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Panel-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
+3.  **Output Adjustment Panel**: Lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
+4. **Render View Panel**: The rendered 3D image appears here. You can [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image using sliders or the mouse and command key. You can choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), [make deeper signals darker](#Making-Deeper-Signals-Darker) using the **Depth Attenuation Slider**, [change background color](#Changing-Background-Color) of image, add a [legend](#Adding-a-Legend), [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
+5. **Clipping Planes Panel:**: Lets you [clip](#Clipping-Planes) 3d objects along given planes. This can be used, for example, to view individual slices of a stack.
+6.  **Channel Properties**: Allows you to [Adjust Properties](#Adjusting-3D-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
+7.  **Record/Export Panel**: Lets you [record and export movies](#Recording-and-Exporting-movies).
 
 => You can open and close panels using the drop-down list that appears when you press the **Show/Hide UI panels** button on the Main Tool Bar.
 
@@ -48,43 +43,13 @@ The panels checked below are shown in the image at the top of this screen:
 • Open **Settings** window.
 
 
-# Workspace Toolbar Tools
-
-The toolbar at the top of the **Workspace** panel partially duplicates tools found in the **Paint Brush** tab of the **Analyze** window (opened from the Main Tool Bar). This allows quick selection (segmentation) of objects of interest in the 3D image.
-
-![Workspace toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace_Tools.png?raw=true)
-
-Click an icon to do the following (from left to right):
-
-**eye**: View or hide the selected object
-
-**disk**: Save original volume data
-
-**biscuits**: "Bake" (save) modified volume based on 3D visualization parameters 
-in **Properties** panel
-
-**X**: Remove selected data from workspace
-
-**Paintbrush+**: Lets you select 3D object across the entire Z plane, within limits set in Clipping Planes panel. Brush properties and selection settings can be adjusted in the Analyze window
-
-**Paintbrush(dot)**: Lets you expand the selection to include connected regions
-
-**Paintbrush–**: Lets you unselect the selected objects
-
-**Broom**: Resets all selections
-
-**Eraser**: Deletes the selected object from the channel
-
-**Saw**: Moves the selected object to a new channel
-
-
-# Workspace Pop-Up Menus
+# Workspace Panel Pop-Up Menus
 
 Right click on any group or channel to reveal a pop-up menu:
 
 ![Group and Channel Pop-up menu](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/3a3c3eac3e1bf5ef4d3f8259bd352ac52262c4c0/WorkspaceRightMouseClick.png)
 
-For a group, you can:
+**For a group, you can:**
 
 **Toggle the Visibility** of the group in the Render View window
 
@@ -99,7 +64,7 @@ For a group, you can:
 **Delete** the group from this project
 
 
-For a channel you can:
+**For a channel you can:**
 
 **Toggle the Visibility** of the channel in the Render View window
 
@@ -130,7 +95,7 @@ in **Properties** panel
 
 **Flip Vertically**
 
-In addition you can:
+**In addition you can:**
 
 **Randomize the Colors** used for each channel in the Render View window
 
@@ -139,6 +104,37 @@ In addition you can:
 **Delete** the channel from this project
 
 and open **Analyze**,  **Information**, **Components & Tracking**, **Noise Reduction**, **Counting and Volume**, **Colocalization Analysis**, and **Convert** windows
+
+
+# Workspace Toolbar Tools
+
+The toolbar at the top of the **Workspace** panel partially duplicates tools found in the **Paint Brush** tab of the **Analyze** window (opened from the Main Tool Bar). This allows quick selection (segmentation) of objects of interest in the 3D image.
+
+![Workspace toolbar](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Workspace_Tools.png?raw=true)
+
+Click an icon to do the following (from left to right):
+
+**eye**: View or hide the selected object
+
+**disk**: Save original volume data
+
+**biscuits**: "Bake" (save) modified volume based on 3D visualization parameters 
+in **Properties** panel
+
+**X**: Remove selected data from workspace
+
+**Paintbrush+**: Lets you select 3D object across the entire Z plane, within limits set in Clipping Planes panel. Brush properties and selection settings can be adjusted in the Analyze window
+
+**Paintbrush(dot)**: Lets you expand the selection to include connected regions
+
+**Paintbrush–**: Lets you unselect the selected objects
+
+**Broom**: Resets all selections
+
+**Eraser**: Deletes the selected object from the channel
+
+**Saw**: Moves the selected object to a new channel
+
 
 
 # Output Adjustment Parameters
@@ -154,6 +150,11 @@ and open **Analyze**,  **Information**, **Components & Tracking**, **Noise Reduc
 **Luminosity (Lum):** uses a multiplier to adjust color intensity, thus increasing the brightness of all signals.
 
 **Equalization (Eql):** also makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
+
+
+
+# Render View parameters
+
 
 # Properties Panel Parameters
 
