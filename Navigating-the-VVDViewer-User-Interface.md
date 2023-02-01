@@ -1,23 +1,27 @@
+# Parts of the VVDViewer User Interface
+
 By default, VVD Viewer displays the following panels and toolbars:
 
 ![Labeled GUI](https://github.com/JaneliaSciComp/VVDViewer/blob/images/GUI_areas_fewer.png?raw=true)
 
-1.  The [**Main Tool Bar**](#Main-Tool-Bar)lets you open files, projects, meshes, analysis window, etc.
+1.  The [**Main Toolbar**](#Main-Toolbar) lets you open files, projects, meshes, analysis window, etc.
 2.  The **Workspace Panel** lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Panel-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
 3.  The [**Output Adjustment Panel**](#Output-Adjustment-Parameters) lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
 4. The **Render View Panel** displays the rendered 3D image. [Controls in this panel](#Render-View-Controls) let you [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image, choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), add a legend, [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
-5. The [**Clipping Planes Panel**](#Clipping-Planes-Panel)lets you view selected portions of the volume. This can be used, for example, to view individual slices of a stack.
-6. The [**Properties**](#Properties-PanelParameters) panel allows you to [Adjust Properties](#Adjusting-3D-Channel-Properties) of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
-7.  The [**Record/Export Panel**](#Controls-in-the-Record/Export-Panel) lets you [make movies](#Recording-and-Exporting-movies).
+5. The [**Clipping Planes Panel**](#Clipping-Planes-Panel) lets you limit the display to selected portions of the rendered volume. This can be used, for example, to view individual slices of a stack.
+6. The [**Properties**](#Properties-Panel-Parameters) panel allows you to modify the appearance of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
+7.  The [**Record/Export Panel**](#Controls-in-the-Record-Export-Panel) lets you [make movies](#Recording-and-Exporting-movies).
 
-=> You can open and close panels using the drop-down list that appears when you press the **Show/Hide UI panels** button on the Main Tool Bar.
+
+**=> **You can open and close panels using the drop-down list that appears when you press the **Show/Hide UI panels** button on the Main Tool Bar.
+
 
 
 # Main Toolbar
 
 ![Main tool bar](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/a10a5d5ce5d9fb60fb11df0f9892b6f49c6af788/MainToolBar_alone.png)
 
-From the **Main Tool Bar** you can:
+From the **Main Toolbar** you can:
 
 • **Open Volume** data, e.g., image stacks
 
@@ -41,6 +45,10 @@ The panels checked below are shown in the image at the top of this screen:
 • Use **PlugIns** for using Neuron Annotator, NBLAST, and Fiji in VVDviewer. Please contact Hideo  (otsunah@janelia.hhmi.org) for support
 
 • Open **Settings** window.
+
+
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
+
 
 
 # Workspace Panel Pop-Up Menus
@@ -106,6 +114,10 @@ in **Properties** panel
 and open **Analyze**,  **Information**, **Components & Tracking**, **Noise Reduction**, **Counting and Volume**, **Colocalization Analysis**, and **Convert** windows
 
 
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
+
+
+
 # Workspace Toolbar Tools
 
 The toolbar at the top of the **Workspace** panel partially duplicates tools found in the **Paint Brush** tab of the **Analyze** window (opened from the Main Tool Bar). This allows quick selection (segmentation) of objects of interest in the 3D image.
@@ -136,6 +148,9 @@ in **Properties** panel
 **Saw**: Moves the selected object to a new channel
 
 
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
+
+
 
 # Output Adjustment Parameters
 
@@ -150,6 +165,10 @@ in **Properties** panel
 **Luminosity (Lum):** uses a multiplier to adjust color intensity, thus increasing the brightness of all signals.
 
 **Equalization (Eql):** also makes dimmer signals  brighter, but it is less useful than Gam/Lum in most cases. It is most useful for equalizing brightness across time points in 4D data sets.
+
+
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
+
 
 
 
@@ -255,6 +274,11 @@ To save the current Render View image as a .tif file, click "Capture" on the Ren
 
 ![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
 
+
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
+
+
+
 # Clipping Planes Panel
 
 Clipping planes allow you to visualize small sections of your rendered volume at a time. For example, it lets you see individual slices of a z-stack. Clipping panes can be useful when volume property settings are inadequate to reveal occluded structures in thick stacks. For each volume channel, a group of six clipping planes can be adjusted independently. 
@@ -295,6 +319,10 @@ There are two methods for clipping plane rotations. To directly adjust clipping 
 **Fix**: When this box is checked, the clipping planes remain in the same place in the **Render View** panel. Then you can see different cross sections of the rendered volume by rotating or translating the object in the **Render View** panel.  
 **Display Planes**: When this box is checked, the clipping planes are always visible in the **Render View** window. If it is unchecked, the clipping planes of the selected volume channel are only visible when the mouse cursor is hovered over the **Clipping Planes** panel.
   
+
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
+
+
 
 # Properties Panel Parameters
 
@@ -351,8 +379,11 @@ set value the highest intensity.
 **Smoothing:** Applies a saddle smoothing filter. This filter is good for deleting voxel lattice pattern from the 0 degree rendering 
 
 
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
 
-# Controls in the Record/Export Panel 
+
+
+# Controls in the Record Export Panel 
 The **Record/Export** panel enables you to animate certain aspects of a volume within the rendering view and export the movie as a .mov file to use in presentations, etc..
  
 ## Basic Movies
@@ -440,3 +471,5 @@ When "Enable cropping" is selected, a yellow rectangle appears in the **Render V
 The “Center X” and “Y” fields allow you to modify where the center of the movie will be in pixel coordinates. In addition, you can modify the “Width” and “Height”. The yellow box will not be in the output, but will remain visible if “Enable Cropping” is selected. 
 The “Reset” button allows you to recalculate the cropping region if you have rotated, zoomed, or panned the view. The cropping square does not resize with the program interface window as you resize it on your computer, but you can click “Reset” to get the snug cropping region back in the render view. 
 
+
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
