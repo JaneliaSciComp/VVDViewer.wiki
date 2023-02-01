@@ -7,7 +7,7 @@ By default, VVD Viewer displays the following panels and toolbars:
 1.  The [**Main Toolbar**](#Main-Toolbar) lets you open files, projects, meshes, analysis window, etc.
 2.  The **Workspace Panel** lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Panel-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
 3.  The [**Output Adjustment panel**](#Output-Adjustment-Parameters) lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
-4. The **Render View panel** displays the rendered 3D image. You can manipulate volumes in the display using [mouse buttons and gestures](#Mouse-Based-Manipulations), or you can use [sliders, buttons, and other controls](#Controls-in-Render-View-Panel) to [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image, choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), add a legend, [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
+4. The **Render View panel** displays the rendered 3D image. You can manipulate volumes in the display using [mouse buttons and gestures](#Mouse-Based-Manipulations), or you can use [sliders, buttons, and other controls](#Controls-in-the-Render-View-Panel) to [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image, choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), add a legend, [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
 5. The [**Clipping Planes panel**](#Clipping-Planes-Panel) lets you limit the display to selected portions of the rendered volume. This can be used, for example, to view individual slices of a stack.
 6. The [**Properties panel**](#Properties-Panel-Parameters) allows you to modify the appearance of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
 7.  The [**Record/Export Panel**](#Controls-in-the-Record-Export-Panel) lets you [make movies](#Recording-and-Exporting-movies).
@@ -175,9 +175,16 @@ in **Properties** panel
 
 ### Mouse Based Manipulations
 
-### Controls in Render View Panel
-![RenderViewTop](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_alone.png?raw=true)
+* Zoom the image by placing the cursor over the image and either turning the mouse scroll wheel or holding down the right mouse button while dragging with the cursor
+* Rotate the image by placing the cursor over the image and holding down the left mouse button while dragging the cursor
+* Reposition the image by placing the cursor over the image and holding down the Command key and the left mouse button while dragging the cursor
 
+
+### Controls in the Render View Panel
+
+**Controls at the top of the Render View Panel**
+
+![RenderViewTop](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_alone.png?raw=true)
 
 The commands in the bar at the top of the Render View window allow you to:
 
@@ -202,86 +209,29 @@ The commands in the bar at the top of the Render View window allow you to:
 * Toggle FreeFly mode on and off. when the checkbox is checked, the image appears as if the camera is inside your sample. 
 
 
-The **Depth Int Slider** on the left side of the **Render View** panel lets you make deeper signals darker. The checkbox above the slider turns depth attenuation on and off and the **Reset** button at the bottom resets to default value. 
+**Zoom controls**
 
-![Example of Depth Attenuation](https://github.com/JaneliaSciComp/VVDViewer/blob/images/DepthAttenuationExample.jpg?raw=true)
-
-[Return to top](#Parts-of-the-VVDViewer-User-Interface)
-
-
-
-### Zoom tools
-You can zoom in or out on the image in the Render View panel by: 
-* Using the slider on the right side of the Render View panel
-* Clicking and Dragging on the Render View panel using the right mouse button 
-* Using the mouse scroll wheel when cursor is on Render View panel
-* Typing a zoom amount in the box at the bottom of the Zoom slider
+The **Zoom controls** on the right side of the Render View image panel let you zoom an image by dragging the slider or typing a zoom amount in the box below the slider 
 
 ![Zoom slider](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Zoom.png?raw=true)
 
-The percent zoom is shown in a box at the bottom of the Zoom slider. 
+You can set the current zoom level as the default by clicking **Save as Default** under the Zoom slider. You can then return to that zoom level by clicking the **Reset** button.
 
-You can set the current zoom level as the default by clicking "Save as Default" under the Zoom slider. You can then return to that zoom level by clicking the "Reset" button.
+**Rotation Controls**
 
-## Rotating 3D images
-
-You can rotate the 3D image by:
-* clicking the left mouse button and dragging with the cursor positioned on the image
-* dragging or clicking a position on the X, Y, and Z sliders at the bottom of the Render View window
-* typing numbers into the X, Y, and Z boxes at the bottom of the Render View window
+The **Rotation controls** at the bottom of the Render View window let you rotate the image by dragging or clicking a position on the X, Y, and Z sliders or by typing numbers into the X, Y, and Z boxes.
 
 ![Rotation sliders](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Rotation.png?raw=true)
 
+To rotate the image in 45-degree increments, select the **45 increments** checkbox to the right of the rotation sliders.
 
-To rotate the image in 45-degree increments, select the "45 increments" checkbox to the right of the rotation sliders.
+To return to the original position, click **Reset to 0** to the left of the rotation sliders.
 
-To return to the original position, click "Reset to 0" to the left of the rotation sliders.
+**Depth Attenuation**
 
+The **Depth Int slider** on the left side of the **Render View** panel lets you make deeper signals darker. The checkbox above the slider turns depth attenuation on and off and the **Reset** button at the bottom resets to default value. 
 
-
-
-## Repositioning image in Render View panel
-
-To drag the image in the Render View window, hold down the Command key and left mouse button while dragging cursor on the window.
-
-## Changing Image Quality and Smoothing
-
-Image quality can be altered using the Quality drop-down list in the Render View Settings panel.
-
-To smooth the image, check the Intrp box in the Render View Settings panel. With the box checked, trilinear interpolation is used to smooth the image; with it unchecked, you actual voxel values are used.
-
-
-## Changing 3D Projection Mode
-
-The slider marked "V. AOV." lets you change the 3D graphical projection mode. With the slider all the way to the left ("Ortho" for orthographic), everything is the same size, regardless of depth. It is good for scientific visualization with a scale bar. 
-
-Sliding the slider to 30 or 45 degrees creates a cabinet projection in which closer objects are larger than farther away objects. It is good for sensing object depth in movies. 
-
-![3D Projection Mode Setting](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_VAOV.png?raw=true)
-
-## Fly-Through Mode
-
-When the FreeFly checkbox is checked, the image appears as if the camera is inside your sample. The user can check the 3D object from inside.
-
-![FreeFly Checkbox](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_FreeFly.png?raw=true)
-
-## Changing Background Color
-
-The background color of the Render View window can be changed by clicking on the color bar next to "Background" in the Render View Settings toolbar. You can choose grayscale or color backgrounds.
-
-![Changing the background color](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_background.png?raw=true)
-
-## Adding a Legend
-
-To add a legend to the Render View image, click "Legend" in the Render View Settings toolbar. This opens a window that allows you to choose which channels you want to indicate in the legend. Click the left circle at the top of the Legend window to close it. The legend will appear on exported images.
-
-![Adding a Legend to Image](https://github.com/JaneliaSciComp/VVDViewer/blob/images/RenderViewLegend.png?raw=true) 
-
-# Exporting Render View Image
-
-To save the current Render View image as a .tif file, click "Capture" on the Render View Settings toolbar.
-
-![Capture image button](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Capture.png?raw=true)
+![Example of Depth Attenuation](https://github.com/JaneliaSciComp/VVDViewer/blob/images/DepthAttenuationExample.jpg?raw=true)
 
 
 [Return to top](#Parts-of-the-VVDViewer-User-Interface)
