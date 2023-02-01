@@ -6,10 +6,10 @@ By default, VVD Viewer displays the following panels and toolbars:
 
 1.  The [**Main Toolbar**](#Main-Toolbar) lets you open files, projects, meshes, analysis window, etc.
 2.  The **Workspace Panel** lets you [select which channels](#Selecting-which-data-are-displayed-in-the-Render-View-window) to show in the Render View window. Right-clicking on a channel in the Workspace panel reveals a [pop-up menu](#Workspace-Panel-Pop-Up-Menus) with several additional visualization tools. The tools in the [Workspace toolbar](#Workspace-Toolbar-Tools) are used to select 3D objects, such as individual cells, in the rendered image. 
-3.  The [**Output Adjustment Panel**](#Output-Adjustment-Parameters) lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
-4. The **Render View Panel** displays the rendered 3D image. [Controls in this panel](#Render-View-Controls) let you [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image, choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), add a legend, [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
-5. The [**Clipping Planes Panel**](#Clipping-Planes-Panel) lets you limit the display to selected portions of the rendered volume. This can be used, for example, to view individual slices of a stack.
-6. The [**Properties**](#Properties-Panel-Parameters) panel allows you to modify the appearance of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
+3.  The [**Output Adjustment panel**](#Output-Adjustment-Parameters) lets you [adjust brightness and contrast](#adjusting-2d-image-brightness-and-contrast) for each channel.
+4. The **Render View panel** displays the rendered 3D image. You can manipulate volumes in the display using [mouse buttons and gestures](#Mouse-Based-Manipulations), or you can use [sliders, buttons, and other controls](#Controls-in-Render-View-Panel) to [zoom](#Zooming-In-and-Out), [rotate](#Rotating-3D-images), or [reposition](#Repositioning-image-in-Render-View-panel) the image, choose [how channels are combined](#Choosing-How-Channels-Are-Combined-in-the-Render-View-Panel), add a legend, [save the image](#Exporting-Render-View-Image) as a .tif file, and more.
+5. The [**Clipping Planes panel**](#Clipping-Planes-Panel) lets you limit the display to selected portions of the rendered volume. This can be used, for example, to view individual slices of a stack.
+6. The [**Properties panel**](#Properties-Panel-Parameters) allows you to modify the appearance of the channel selected in the **Workspace** panel. You can change the color of the channel, adjust brightness and contrast, add a scale bar to the image, etc.
 7.  The [**Record/Export Panel**](#Controls-in-the-Record-Export-Panel) lets you [make movies](#Recording-and-Exporting-movies).
 
 
@@ -171,9 +171,11 @@ in **Properties** panel
 
 
 
+# Render View Panel
 
-# Render View Controls
+### Mouse Based Manipulations
 
+### Controls in Render View Panel
 ![RenderViewTop](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_alone.png?raw=true)
 
 
@@ -199,8 +201,14 @@ The commands in the bar at the top of the Render View window allow you to:
 
 * Toggle FreeFly mode on and off. when the checkbox is checked, the image appears as if the camera is inside your sample. 
 
-The **Depth Int Slider** on the left side of the **Render View** panel lets you make deeper signals darker. Checkbox above the slider turns depth attenuation on and off. 
+
+The **Depth Int Slider** on the left side of the **Render View** panel lets you make deeper signals darker. The checkbox above the slider turns depth attenuation on and off and the **Reset** button at the bottom resets to default value. 
+
 ![Example of Depth Attenuation](https://github.com/JaneliaSciComp/VVDViewer/blob/images/DepthAttenuationExample.jpg?raw=true)
+
+[Return to top](#Parts-of-the-VVDViewer-User-Interface)
+
+
 
 ### Zoom tools
 You can zoom in or out on the image in the Render View panel by: 
