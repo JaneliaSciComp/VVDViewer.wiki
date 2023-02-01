@@ -174,31 +174,32 @@ in **Properties** panel
 
 # Render View Controls
 
-The commands at the top of the Render View window allow you to:
-
 ![RenderViewTop](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Render_View_Settings_alone.png?raw=true)
 
-Choose how channels are combined in rendered image (**Layered**, **Depth**, or **Composite**)
 
-**Capture** the current Render View image as a .tif file
+The commands in the bar at the top of the Render View window allow you to:
 
-Change the **Background** color
+* Choose how channels are combined in rendered image (**Layered**, **Depth**, or **Composite**)
 
-Mark the **Center** of rotation of the image. Uncheck the box if you don't want the marker to appear on a captured image or movie.
+* **Capture** the current Render View image as a .tif file
 
-Add **Info** regarding FPS, time, etc. to rendered image.
+* Change the **Background** color
 
-Add a **Legend** to the rendered image
+* Mark the **Center** of rotation of the image. Uncheck the box if you don't want the marker to appear on a captured image or movie.
 
-Turn interpolation (****Intrp****) on/off. With the box checked, trilinear interpolation is used to smooth the image; with it unchecked, you actual voxel values are used.
+* Add **Info** regarding FPS, time, etc. to rendered image.
 
-Image quality can be altered using the Quality drop-down list in the Render View Settings panel.
+* Add a **Legend** to the rendered image
 
-To smooth the image, check the Intrp box in the Render View Settings panel. 
+* Turn interpolation (****Intrp****) on/off. With the box checked, trilinear interpolation is used to smooth the image; with it unchecked, you actual voxel values are used.
 
+* Adjust image **Quality** using the drop-down list.
 
+* Change the 3D graphical projection mode (**V. AOV.** slider). With the slider all the way to the left ("Ortho" for orthographic), everything is the same size, regardless of depth. This is best for creating figures with a scale bar. Sliding the slider to 30 or 45 degrees creates a cabinet projection in which closer objects are larger than farther away objects. This is good for visualizing object depth in movies. 
 
-**Depth Int Slider** lets you make deeper signals darker. Checkbox above the slider turns depth attenuation on and off. 
+* Toggle FreeFly mode on and off. when the checkbox is checked, the image appears as if the camera is inside your sample. 
+
+The **Depth Int Slider** on the left side of the **Render View** panel lets you make deeper signals darker. Checkbox above the slider turns depth attenuation on and off. 
 ![Example of Depth Attenuation](https://github.com/JaneliaSciComp/VVDViewer/blob/images/DepthAttenuationExample.jpg?raw=true)
 
 ### Zoom tools
