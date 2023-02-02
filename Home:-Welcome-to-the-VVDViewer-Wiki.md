@@ -4,6 +4,3 @@ With VVDViewer, you get excellent rendering quality with three different render 
 
 This wiki explains the features of VVDViewer and provides tips for getting the most out of the software.
 
-* [**Getting Started**](https://github.com/JaneliaSciComp/VVDViewer/wiki/Navigating-the-VVDViewer-User-Interface)
-
-* [**Analysis Tools**](https://github.com/JaneliaSciComp/VVDViewer/wiki/Analysis#analysis-tools)
