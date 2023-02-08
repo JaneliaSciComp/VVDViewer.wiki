@@ -13,7 +13,7 @@ By default, VVD Viewer displays the following panels and toolbars:
 7.  The [**Record/Export Panel**](#Controls-in-the-Record-Export-Panel) lets you [make movies](#Recording-and-Exporting-movies).
 
 
-**=> **You can open and close panels using the drop-down list that appears when you press the **Show/Hide UI panels** button on the Main Tool Bar.
+**Note:** You can open and close panels using the drop-down list that appears when you press the **Show/Hide UI panels** button on the Main Tool Bar.
 
 
 
