@@ -240,7 +240,7 @@ The **Depth Int slider** on the left side of the **Render View** panel lets you 
 
 # Clipping Planes Panel
 
-Clipping planes allow you to visualize small sections of your rendered volume at a time. For example, it lets you see individual slices of a z-stack. Clipping panes can be useful when volume property settings are inadequate to reveal occluded structures in thick stacks. For each volume channel, a group of six clipping planes can be adjusted independently. 
+Clipping planes allow you to view a limited portion of your rendered volume. For example, it lets you see individual slices of a z-stack or reveal occluded structures in thick stacks. For each volume channel, a group of six clipping planes can be adjusted independently. 
 
 ![Clipping volume data](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Clipping.png?raw=true) 
 
@@ -259,17 +259,13 @@ The following controls are present in the Clipping Planes panel, from top to bot
 • LowTransBack: Only the back planes are shown with low opacity.  
 • NormalBack: Only the back planes are shown, color-coded as in normal mode.  
 
-**X, Y, and Z sliders**: These sliders set the positions of clipping planes (+X, -X, +Y, -Y, +Z, and -Z. These planes are  color-coded  red, magenta, green, yellow, blue, and cyan. You can also set the locations of the planes by typing numbers into the boxes above and below the sliders. For X and Y, the numbers are in voxels; for Z, the numbers refer to slice numbers. **Note**, when clipping planes are reset, the numbers in the boxes below the sliders show the total number of voxels in the X and Y dimensions and the number of slices in the Z stack.  
-
-**Example:** If the Z+ slider is set to 10 and the Z- slider is set to 20, only slices 10-20 of the image stack will be shown. Set the difference to 1 to visualize a single image from the stack.
+**X, Y, and Z sliders** set the positions of clipping planes (+X, -X, +Y, -Y, +Z, and -Z. You can also set the locations of the planes by typing numbers into the boxes above and below the sliders. For X and Y, the numbers are in voxels; for Z, the numbers refer to slice numbers. 
   
-**Link**: When this box is checked, moving the sliders moves the two opposite clipping planes at the same time. This allows you to quickly scan through all sections in the volume, e.g., to quickly see an entire stack, one slice at a time.
+**Link**: When this box is checked, moving the sliders moves the two opposite clipping planes at the same time. This allows you to quickly scan through sections of the volume, e.g., to go through the stack one slice at a time.
 
 **Reset Clips**: Click this button to remove all clipping planes
 
-**XZ, YZ, and XY buttons**: These buttons and the number boxes below them provide a quick way to set the distance between opposite clipping planes. First type a number into the number box, then click the **XZ**, **YZ**, or **XY** button above that box. **Note:** When you click the **XZ**, **YZ**, or **XY** button, the **Link** box will automatically be checked. You can then use the sliders to change the position of the section.
-
-**Example**: If you type "1" in the box below **XY**, then click **XY**, a single slice from the middle of your volume stack will be displayed in the **Render View** window. The **Link** box is checked, so if you move the Z sliders, you can quickly scroll through the image stack.
+**XZ, YZ, and XY buttons**: These buttons and the number boxes below them provide a quick way to set the distance between opposite clipping planes. Type a number into the number box, then click the **XZ**, **YZ**, or **XY** button above that box. 
 
 ### Clipping Plane Rotations
 Rotating the clipping planes is useful when a scan is tilted at an angle.  
