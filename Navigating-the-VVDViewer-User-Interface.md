@@ -240,40 +240,38 @@ The **Depth Int slider** on the left side of the **Render View** panel lets you 
 
 # Clipping Planes Panel
 
-Clipping planes allow you to view a limited portion of your rendered volume. For example, it lets you see individual slices of a z-stack or reveal occluded structures in thick stacks. For each volume channel, a group of six clipping planes can be adjusted independently. 
-
-![Clipping volume data](https://github.com/JaneliaSciComp/VVDViewer/blob/images/Clipping.png?raw=true) 
-
-## Controls in the Clipping Planes panel
+Clipping planes allow you to view a subsection of your rendered volume. For example, it lets you see individual slices of a z-stack or reveal occluded structures in thick stacks. For each volume channel, a group of six clipping planes can be adjusted independently. 
 
 The following controls are present in the Clipping Planes panel, from top to bottom:
 
 ![Clipping Panel](https://github.com/JaneliaSciComp/VVDViewer/blob/images/ClippingPanel.png?raw=true) 
 
-**Sync All Chan.**: When this box is checked, all channels use the same clipping plane settings. 
- 
-**Display Mode**: This drop-down list allows you to change how the clipping panes appear on the rendered volume in the **Render View** window. 
-• Normal: Color-coded planes with high opacity.  
-• Frame: Only the frame of the planes are shown.  
-• LowTrans: Planes are shown with low opacity, not color-coded.  
-• LowTransBack: Only the back planes are shown with low opacity.  
-• NormalBack: Only the back planes are shown, color-coded as in normal mode.  
+**Sync All Chan.**: When this box is checked, all channels use the same clipping plane settings.
 
-**X, Y, and Z sliders** set the positions of clipping planes (+X, -X, +Y, -Y, +Z, and -Z. You can also set the locations of the planes by typing numbers into the boxes above and below the sliders. For X and Y, the numbers are in voxels; for Z, the numbers refer to slice numbers. 
+The **Display Mode** drop-down list allows you to change how the clipping panes appear on the rendered volume in the **Render View** window:
+* Normal: Color-coded planes with high opacity.  
+* Frame: Only the frame of the planes are shown.  
+* LowTrans: Planes are shown with low opacity, not color-coded.  
+* LowTransBack: Only the back planes are shown with low opacity.  
+* NormalBack: Only the back planes are shown, color-coded as in normal mode.  
+
+The **X, Y, and Z sliders** and the boxes above and below the sliders set the positions of clipping planes (+X, -X, +Y, -Y, +Z, and -Z). For X and Y, the numbers are in voxels; for Z, the numbers refer to slice numbers. 
   
-**Link**: When this box is checked, moving the sliders moves the two opposite clipping planes at the same time. This allows you to quickly scan through sections of the volume, e.g., to go through the stack one slice at a time.
+**Link**: When this box is checked, moving the sliders moves the two opposite clipping planes (e.g., +Z and –Z) at the same time. This makes it easy to scan through the volume, e.g., to go through the stack one slice at a time.
 
-**Reset Clips**: Click this button to remove all clipping planes
+The **Reset Clips** button removes all clipping planes
 
-**XZ, YZ, and XY buttons**: These buttons and the number boxes below them provide a quick way to set the distance between opposite clipping planes. Type a number into the number box, then click the **XZ**, **YZ**, or **XY** button above that box. 
+**XZ, YZ, and XY buttons** and the number boxes below them let you set the distance between opposite clipping planes. Type a number into the number box, then click the **XZ**, **YZ**, or **XY** button above that box to set the clipping planes. 
 
-### Clipping Plane Rotations
-Rotating the clipping planes is useful when a scan is tilted at an angle.  
-The group of six clipping planes can be rotated independently of the selected volume channel. 
-There are two methods for clipping plane rotations. To directly adjust clipping plane rotations, change the rotation values using sliders or numeric boxes. To rotate clipping planes using rotation controls in the **Render View** panel, first rotate the view to an angle, so that the user is looking straight at a desired XY plane. Then, click “**Align to View**” to rotate clipping planes to align with the intended XY plane. 
-**Fix**: When this box is checked, the clipping planes remain in the same place in the **Render View** panel. Then you can see different cross sections of the rendered volume by rotating or translating the object in the **Render View** panel.  
+**Clipping Plane Rotation Options**
+
+**Fix**: When this box is checked, the clipping planes remain in the same place in the **Render View** panel as you rotate or translate the rendered volume, so you see different cross sections.
+
 **Display Planes**: When this box is checked, the clipping planes are always visible in the **Render View** window. If it is unchecked, the clipping planes of the selected volume channel are only visible when the mouse cursor is hovered over the **Clipping Planes** panel.
-  
+
+The **Align to View** button rotates the clipping plane to match the rotation of the volume in the **Render View** panel.
+
+The **Sliders and number boxes** let you rotate clipping planes without rotating the rendered volume.
 
 [Return to top](#Parts-of-the-VVDViewer-User-Interface)
 
