@@ -14,3 +14,11 @@ This wiki explains the features of VVDViewer and provides tips for getting the m
 [![Mac](https://img.shields.io/static/v1?style=for-the-badge&logo=&label=&message=Mac&color=00a835)](https://github.com/JaneliaSciComp/VVDViewer/releases/download/1.6.4/VVDViewer040723-macosx-vulkan.dmg)
  
 - If you get Vulkan-related errors, please try to update your graphics device driver.
+
+TODO:
+- re-iterate points on the side with a few more explanations
+- link to HowTo videos
+- add a nice graphic/video on the frontpage
+- link to image.sc forum for discussion
+- mention Fiji-link of vvd viewer
+- add example datasets/images (Stephan will upload to figshare)
