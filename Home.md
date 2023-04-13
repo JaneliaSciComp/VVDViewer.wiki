@@ -22,16 +22,13 @@ With VVDViewer, you get excellent rendering quality with three different render 
 [![Mac](https://img.shields.io/static/v1?style=for-the-badge&logo=&label=&message=Mac&color=00a835)](https://github.com/JaneliaSciComp/VVDViewer/releases/download/1.6.4/VVDViewer040723-macosx-vulkan.dmg)
 
 ## Additional Help
-- Readme
-- link to image.sc forum for discussion
-
-###  How-To Videos
-coming soon
+* [Readme](https://github.com/JaneliaSciComp/VVDViewer#readme) file providing information on downloading and citing VVD Viewer and links to source code.
+* Link to image.sc forum for discussion
+* How-To Videos
+    - coming soon
 
 ### Example Date Sets
-coming soon (Stephan will upload to figshare)
-
-- add a nice graphic/video on the frontpage
+coming soon (will be uploaded to figshare)
 
 
 
