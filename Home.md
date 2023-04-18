@@ -10,11 +10,11 @@ Versatile Volume Data (VVD) Viewer is an interactive rendering tool for visualiz
 * [Perform analyses](https://github.com/JaneliaSciComp/VVDViewer/wiki/4.-Analysis)
 such as segmentation and particle detection
 
-VVD Viewer combines rendering of multi-channel volume data and polygon mesh (surface) data and allows the properties of each channel and dataset to be adjusted quickly and independently. The data can then be combined into a single 3D image showing the relationship between individually labeled structures (e.g., neurons) without background noise. The tool is designed for neurobiologists to better visualize confocal samples stained with fluorescent markers.
+VVDViewer combines rendering of multi-channel volume data and polygon mesh (surface) data and allows the properties of each channel and dataset to be adjusted quickly and independently. The data can then be combined into a single 3D image showing the relationship between individually labeled structures (e.g., neurons) without background noise. The tool is designed for neurobiologists to better visualize confocal samples stained with fluorescent markers.
 
 With VVDViewer, you get excellent rendering quality with three different render modes (composite, depth, layer), interactive 3D segmentation, and 3D visualization of huge chunked datasets (>100GB). 
 
-## Fiji-link of vvd viewer
+## Fiji-link of VVDViewer
 
 ## Download 
 
@@ -24,7 +24,7 @@ With VVDViewer, you get excellent rendering quality with three different render 
 [![Mac](https://img.shields.io/static/v1?style=for-the-badge&logo=&label=&message=Mac&color=00a835)](https://github.com/JaneliaSciComp/VVDViewer/releases/download/1.6.4/VVDViewer040723-macosx-vulkan.dmg)
 
 ## Additional Help
-* [Readme](https://github.com/JaneliaSciComp/VVDViewer#readme) file providing information on downloading and citing VVD Viewer and links to source code.
+* [Readme](https://github.com/JaneliaSciComp/VVDViewer#readme) file providing information on downloading and citing VVDViewer and links to source code.
 * Link to image.sc forum for discussion
 * How-To Videos
     - coming soon
