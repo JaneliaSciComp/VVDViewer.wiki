@@ -1,6 +1,6 @@
 # Welcome to the VVDViewer User Manual
 
-![cells](https://raw.githubusercontent.com/JaneliaSciComp/VVDViewer/d5bb61ffef8dee5b777daa8e75329c5539c7612f/threecells%20copy.png)
+
 
 Versatile Volume Data (VVD) Viewer is an interactive rendering tool for visualizing and analyzing confocal microscopy data. This wiki explains the features of VVDViewer and provides tips for getting the most out of the software. Using the menu to the right you can learn to:
 
