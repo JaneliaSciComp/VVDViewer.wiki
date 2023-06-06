@@ -25,6 +25,7 @@ With VVDViewer, you get excellent rendering quality with three different render 
 
 ## Quick start
 
+Click here to watch the quick start video:
 [![Quick start video](https://img.youtube.com/vi/3ExkzQMpjas/0.jpg)](https://www.youtube.com/watch?v=3ExkzQMpjas)
 
 
