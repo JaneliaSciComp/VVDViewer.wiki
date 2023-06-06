@@ -18,10 +18,9 @@ With VVDViewer, you get excellent rendering quality with three different render 
 
 ## Download 
 
-- Click on your operating system to download VVDViewer:
+- Click to download the latest version of VVD for your operating system:
 
-[![Windows](https://img.shields.io/static/v1?style=for-the-badge&logo=&label=&message=Windows&color=0f83db)](https://github.com/JaneliaSciComp/VVDViewer/releases/download/1.6.4/VVDViewer040723-win64-vulkan.zip)
-[![Mac](https://img.shields.io/static/v1?style=for-the-badge&logo=&label=&message=Mac&color=00a835)](https://github.com/JaneliaSciComp/VVDViewer/releases/download/1.6.4/VVDViewer040723-macosx-vulkan.dmg)
+[![download](https://img.shields.io/static/v1?style=for-the-badge&logo=&label=&message=Download&color=0f83db)](https://github.com/JaneliaSciComp/VVDViewer/releases/latest)
 
 ## Quick start
 
