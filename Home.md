@@ -29,15 +29,10 @@ Click here to watch the quick start video:
 
 [![Quick start video](https://img.youtube.com/vi/3ExkzQMpjas/0.jpg)](https://www.youtube.com/watch?v=3ExkzQMpjas)
 
-
 ## Additional Help
 * [Readme](https://github.com/JaneliaSciComp/VVDViewer#readme) file providing information on downloading and citing VVDViewer and links to source code.
-* Link to image.sc forum for discussion
-* How-To Videos
-    - coming soon
+* Link to image.sc forum for discussion (coming soon)
 
 ### Example Date Sets
-coming soon (will be uploaded to figshare)
-
-
+* Coming soon (will be uploaded to figshare)
 
