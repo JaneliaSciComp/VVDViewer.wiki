@@ -14,8 +14,6 @@ VVDViewer combines rendering of multi-channel volume data and polygon mesh (surf
 
 With VVDViewer, you get excellent rendering quality with three different render modes (composite, depth, layer), interactive 3D segmentation, and 3D visualization of huge chunked datasets (>100GB). 
 
-## Fiji-link of VVDViewer
-
 ## Download 
 
 - Click to download the latest version of VVD for your operating system:
