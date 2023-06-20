@@ -30,6 +30,7 @@ Click here to watch the quick start video:
 
 [4D zebrafish eye development](https://janelia-flylight-color-depth.s3.amazonaws.com/Color_Depth_MIPs_For_Download/Zebrafish_4D_Eye_12hpf_nuc%26mem_5min.zip)
 If you use this data, please cite the following paper.<be>
+Six sample data of Drosophila brains. The data are released on this manuscript.
 "A complex choreography of cell movements shapes the vertebrate eye."<br>
 Kristen M. Kwan, Hideo Otsuna, Hinako Kidokoro, Keith R. Carney, Yukio Saijoh, Chi-Bin Chien.
 Development (2012) 139 (2): 359–372.<be><be>
