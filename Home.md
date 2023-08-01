@@ -43,6 +43,9 @@ Six examples of Drosophila brain data published in this manuscript:<br>
 
 ## Additional Help
 * [Readme](https://github.com/JaneliaSciComp/VVDViewer#readme) file providing information on downloading and citing VVDViewer and links to source code.
-* Link to image.sc forum for discussion (coming soon)
+* We are happy to support you. Please write comments and discussion [here](https://forum.image.sc/t/announcing-vvdviewer-3d-4d-rendering-and-segmentation-software/82626?preview_theme_id=0) in image.sc forum. 
+
+## Community Partnerships
+We are proud to announce that VVDViewer is now a Community Partner with [image.sc](https://forum.image.sc/), a forum for scientific image software. We are looking forward to contributing to and benefiting from this vibrant community.
 
 
