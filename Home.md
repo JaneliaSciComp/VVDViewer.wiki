@@ -20,6 +20,10 @@ With VVDViewer, you get excellent rendering quality with three different render 
 
 [![download](https://img.shields.io/static/v1?style=for-the-badge&logo=&label=&message=Download&color=0f83db)](https://github.com/JaneliaSciComp/VVDViewer/releases/latest)
 
+Older versions of VVDViewer might not be compatible with the latest Mac OS, Sonoma. If you encounter any issues on Sonoma, please ensure that VVDViewer is updated to the most recent version.
+
+If you get Vulkan-related errors, please try to update your graphics device driver.
+
 ## Quick start
 
 Click here to watch the quick start video:
